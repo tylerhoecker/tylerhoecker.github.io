@@ -25,7 +25,7 @@ baseurl                  : #"/tylerhoecker"
 repository               : "tylerhoecker/tylerhoecker.github.io"
 teaser                   : "/assets/images/nowitna.JPG"
 logo                     : "/assets/images/pyramid_logo.png"
-masthead_title           : 'Tyler Hoecker'
+masthead_title           : ''
 # breadcrumbs            : false # true, false (default)
 words_per_minute         : 200
 comments:
