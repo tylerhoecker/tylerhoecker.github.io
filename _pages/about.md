@@ -6,13 +6,13 @@ last_modified_at: 2020-01-09T20:23:03-05:00
 #toc: true
 ---
 
-I'm a Ph.D. candidate at the Univeristy of Wisconsin-Madison, where I work in [Dr. Monica Turner's Ecosystem and Landscape Ecology Lab](http://landscape.zoology.wisc.edu/index.html). 
+I study fire as a local catalyst of global climate change. I am currently a Climate Adaptation Postdoctoral Scholar with the U.S. Geological Survey's Northwest Climate Adaptation Science Center (NW-CASC). The NW-CASC is based at the University of Washing in Seattle; I'm located in Missoula, MT. 
 
-[Download my CV as a PDF.](/assets/pdfs/hoecker_cv_2019_03_10.pdf)
+[Download my CV as a PDF.](/assets/pdfs/Hoecker_Tyler_CV_2021.pdf)
 
 ##  Research interests 
 
-My dissertation asks how climate change and more fire will alter the character and function of forests across the northern US Rocky Mountains. I’m using experimental, observational and simulation modeling studies to disentangle the interacting drivers of change and anticipate future ecosystem trajectories. My current projects investigate changes in the structure and composition of forests after short-interval fires, identify where fire could catalyze novel regeneration trajectories, and anticipate the consequences of fire-regime change for wildlife habitat.
+DISSERTATION
 
 Natural and human systems across the globe are changing at unprecedented rates. My research seeks to understand how fire -a key driver of material and energy cycling, species composition, and ecosystem function across much of North America’s forests- will shape the future of forest ecosystems and impact their role in broader coupled social-ecological systems. 
 
@@ -28,12 +28,11 @@ Before beginning graduate school, I spent six months living aboard a small sailb
 
 ## Contact
 
-431 Birge Hall  
-430 Lincoln Drive   
-Madison, Wisconsin 53706   
+Franke College of Forestry and Conservation
+University of Montana 
+32 Campus Drive
+Missoula, MT 59812
 Email: hoecker [at] wisc [dot] edu  
 Twitter: @tylerhoecker  
-Website: tylerhoecker.com  
-ORCID: 0000-0001-8680-8809  
 
 
