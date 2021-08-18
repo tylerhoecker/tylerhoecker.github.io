@@ -6,13 +6,15 @@ last_modified_at: 2020-01-09T20:23:03-05:00
 #toc: true
 ---
 
-I study fire as a local catalyst of global climate change. I am currently a Climate Adaptation Postdoctoral Scholar with the U.S. Geological Survey's Northwest Climate Adaptation Science Center (NW-CASC). The NW-CASC is based at the University of Washing in Seattle; I'm located in Missoula, MT. 
+I study fire as a local catalyst of global climate change. 
+
+I am currently a Climate Adaptation Postdoctoral Scholar with the [Northwest Climate Adaptation Science Center (NW-CASC)](https://nwcasc.uw.edu/). The NW-CASC is partnership between northwestern universities and the USGS and is based at the University of Washington's Earthlab. I'm located at the University of Montana in Missoula. 
 
 [Download my CV as a PDF.](/assets/pdfs/Hoecker_Tyler_CV_2021.pdf)
 
 ##  Research interests 
 
-DISSERTATION
+I earned my Ph.D. from the University of Wisconsin-Madison, where I worked in the Landscape and Ecosystem Ecology Lab under the supervision of Dr. Monica Turner. I’ve integrated experimental and observational evidence to untangle the drivers of postfire conifer regeneration, identify hotspots of regeneration failure, anticipate changes in forest structure and composition, and forecast impacts on wildlife. I used a conifer regeneration experiment, focused on areas of concern to managers in Grand Teton National Park, to map hotspots of vulnerability to short-interval fire. The experiment also revealed that microclimatic conditions created by short-interval fires are often outside of seedling tolerances, compounding abiotic variation arising from topography (Hoecker et al. 2020a). We further showed that low propagule pressure provided by immature trees constrains regeneration after short-interval fire (Gill et al. 2021). Following an unusually severe fire in Glacier that reburned 15-year-old forests, we developed a proposal in collaboration with National Park Service ecologists and were awarded fuels reserve funds to compare regeneration trajectories under historical and contemporary fire frequencies. This work combines two years of field research with statistical and simulation modeling to help the park anticipate the composition of their future forests. In Glacier, short-interval fires are less likely to initiate transitions to non-forested states than in semi-arid systems, but they do reduce postfire tree density and reinforce the dominance of a few fire-adapted species (Hoecker et al. in review). I am eager to follow the long-term development of these stands because they offer important windows into the future, and to include USU students this work. 
 
 Natural and human systems across the globe are changing at unprecedented rates. My research seeks to understand how fire -a key driver of material and energy cycling, species composition, and ecosystem function across much of North America’s forests- will shape the future of forest ecosystems and impact their role in broader coupled social-ecological systems. 
 
