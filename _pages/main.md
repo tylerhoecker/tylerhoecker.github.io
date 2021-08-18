@@ -28,13 +28,6 @@ feature_row:
     url: "/wildlife/"
     btn_class: "btn--primary"
     btn_label: "Learn more"    
-
- - image_path: /assets/images/glacier.png
-    title: "Fire-driven change in forests of Glacier"
-    excerpt: "Contrasting fires foreshadow shifts in mesic mixed-conifer forests of the US Northern Rockies"
-    url: "/glacier/"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"     
 ---
 
 {% include feature_row %}
