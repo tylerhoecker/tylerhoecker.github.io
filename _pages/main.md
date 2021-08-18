@@ -5,29 +5,36 @@ header:
   overlay_color: "#5e616c"
   overlay_image: /assets/images/fire_banner.jpg
 excerpt: 
-  "Landscape and ecosystem ecology in a rapidly changing world" 
+  "I study fire as a local catalyst of global climate change" 
 
 feature_row:
   - image_path: /assets/images/nowitna_map.png
     title: "Paleofire ecology in boreal Alaska"
-    excerpt: "A 450-year record of fire, vegetation and climate shows variable drivers of fire activity, and rapid 20th-century increases in burning."
+    excerpt: "Negative vegetation feedbacks maintained asynchronous fire activity during the Holocene, modern increases are unprecedented"
     url: "/boreal_forest_paleofire/"
     btn_class: "btn--primary"
     btn_label: "Learn more"
   
   - image_path: /assets/images/calipers.JPG
     title: "Regeneration after short-interval fires"
-    excerpt: "An experiment to test the impact of landscape position on seedling germination and survival."
+    excerpt: "An experiment to test the impact of landscape position on seedling establishment in the Greater Yellowstone Ecosystem."
     url: "/seed_addition/"
     btn_class: "btn--primary"
     btn_label: "Learn more" 
   
   - image_path: /assets/images/maxent.png
-    title: "Future species distribution modeling"
-    excerpt: "A proof-of-concept analysis forecasting changes in black-backed woodpecker habitat."
-    url: "/habitat/"
+    title: "Wildlife habitat during the 21st century"
+    excerpt: "Interactions between climate and fire-driven vegetation change constrain the distributions of forest vertebrates during the 21st century"
+    url: "/wildlife/"
     btn_class: "btn--primary"
     btn_label: "Learn more"    
+
+ - image_path: /assets/images/glacier.png
+    title: "Fire-driven change in forests of Glacier"
+    excerpt: "Contrasting fires foreshadow shifts in mesic mixed-conifer forests of the US Northern Rockies"
+    url: "/glacier/"
+    btn_class: "btn--primary"
+    btn_label: "Learn more"     
 ---
 
 {% include feature_row %}
