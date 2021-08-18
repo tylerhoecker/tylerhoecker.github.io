@@ -9,21 +9,21 @@ excerpt:
 
 feature_row:
   - image_path: /assets/images/calipers.JPG
-    title: "Postfire regeneration"
-    excerpt: "Experiments and studies to understand contraints on postfire tree regeneration"
-    url: "/regeneration/"
+    title: "Postfire regeneration in Glacier"
+    excerpt: "Recent fires foreshadow potential shifts in subalpine forests"
+    url: "/glacier/"
     btn_class: "btn--primary"
     btn_label: "Learn more" 
   - image_path: /assets/images/niche_dimensions_concept.png
     title: "Wildlife habitat"
-    excerpt: "Using simulations of future forest conditions to anticipate the impacts of fire on wildlife"
+    excerpt: "Simulations of future forest conditions indicate large impacts from fire on wildlife"
     url: "/wildlife/"
     btn_class: "btn--primary"
     btn_label: "Learn more"    
  - image_path: /assets/images/XXXXX.png
     title: "Fire-catalyzed forest transitions"
-    excerpt: "Anticipating forest transitions in the Northwestern US"
-    url: "/glacier/"
+    excerpt: "New work to anticipate forest transitions in the Northwestern US"
+    url: "/nwcasc/"
     btn_class: "btn--primary"
     btn_label: "Learn more"     
 ---
