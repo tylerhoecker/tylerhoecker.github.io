@@ -29,8 +29,7 @@ feature_row:
     url: "/glacier/"
     btn_class: "btn--primary"
     btn_label: "Learn more"     
-
-
+{% include feature_row %}
 
 feature_row:
 
@@ -40,7 +39,6 @@ feature_row:
     url: "/boreal_forest_paleofire/"
     btn_class: "btn--primary"
     btn_label: "Learn more"
-  
+{% include feature_row %}
 ---
 
-{% include feature_row %}
