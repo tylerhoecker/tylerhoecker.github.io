@@ -1,22 +1,17 @@
 ---
 permalink: /about/
 title: "About"
-#excerpt: ""
-last_modified_at: 2020-01-09T20:23:03-05:00
-#toc: true
 ---
 
-I study fire as a local catalyst of global climate change. 
+I study fire as a local catalyst of global climate change.
 
-I am currently a Climate Adaptation Postdoctoral Scholar with the [Northwest Climate Adaptation Science Center (NW-CASC)](https://nwcasc.uw.edu/). The NW-CASC is partnership between northwestern universities and the USGS and is based at the University of Washington's Earthlab. I'm located at the University of Montana in Missoula. 
-
-[Download my CV as a PDF.](/assets/pdfs/Hoecker_Tyler_CV_2021.pdf)
+I am currently a Climate Adaptation Postdoctoral Scholar with the [Northwest Climate Adaptation Science Center (NW-CASC)](https://nwcasc.uw.edu/). The NW-CASC is partnership between northwestern universities and the USGS and is based at the University of Washington's [Earthlab](earthlab.uw.edu). I'm located in [Dr. Solomon Dobrowski's Forest Landscape Ecology Lab](https://www.cfc.umt.edu/research/forestlandscapeecologylab/) at the University of Montana in Missoula. [Download my CV as a PDF.](/assets/pdfs/Hoecker_Tyler_CV_2021.pdf)
 
 ##  Research interests 
 
-I earned my Ph.D. from the University of Wisconsin-Madison, where I worked in the Landscape and Ecosystem Ecology Lab under the supervision of Dr. Monica Turner. I’ve integrated experimental and observational evidence to untangle the drivers of postfire conifer regeneration, identify hotspots of regeneration failure, anticipate changes in forest structure and composition, and forecast impacts on wildlife. I used a conifer regeneration experiment, focused on areas of concern to managers in Grand Teton National Park, to map hotspots of vulnerability to short-interval fire. The experiment also revealed that microclimatic conditions created by short-interval fires are often outside of seedling tolerances, compounding abiotic variation arising from topography (Hoecker et al. 2020a). We further showed that low propagule pressure provided by immature trees constrains regeneration after short-interval fire (Gill et al. 2021). Following an unusually severe fire in Glacier that reburned 15-year-old forests, we developed a proposal in collaboration with National Park Service ecologists and were awarded fuels reserve funds to compare regeneration trajectories under historical and contemporary fire frequencies. This work combines two years of field research with statistical and simulation modeling to help the park anticipate the composition of their future forests. In Glacier, short-interval fires are less likely to initiate transitions to non-forested states than in semi-arid systems, but they do reduce postfire tree density and reinforce the dominance of a few fire-adapted species (Hoecker et al. in review). I am eager to follow the long-term development of these stands because they offer important windows into the future, and to include USU students this work. 
+I earned my Ph.D. from the University of Wisconsin-Madison, where I worked in the [Landscape and Ecosystem Ecology Lab](http://landscape.zoology.wisc.edu/) under the supervision of Dr. Monica Turner. My dissertation investigated interactions between short-interval fires and topographic position on postfire regeneration, consequences of forest change for wildlife in the Greater Yellowstone, and shifts in tree composition after recent fires in Glacier National Park. Read more about these projects on the [Research page](https://tylerhoecker.github.io/research/).
 
-Natural and human systems across the globe are changing at unprecedented rates. My research seeks to understand how fire -a key driver of material and energy cycling, species composition, and ecosystem function across much of North America’s forests- will shape the future of forest ecosystems and impact their role in broader coupled social-ecological systems. 
+Natural and human systems across the globe are changing at unprecedented rates. My research seeks to understand how fire -a key driver of material and energy cycling, species composition, and ecosystem function across much of North America’s forests- will shape the future of forest ecosystems and impact their role in broader coupled social-ecological systems. My work is focused on forests in western North America (Alaska's boreal forest and the US Northern Rockies), covering stand to landscape spatial scales and paleoecological to contemporary time scales.
 
 Landscape ecology focuses on how the spatial relationships of processes constrain their behavior, but is also explicitly concerned with the ways that human and non-human processes interact. My work seeks to use the mechanistic insights gained from ecological research to inform forest management. I ask basic ecological questions: How do forests respond to rare or novel disturbances? What are the biophysical constraints on tree regeneration? But these have significant implications for our relationship with ecosystems: What services do we gain or lose when forests become grasslands? How does reorganization of forests impact animal biodiversity? My work has a home in landscape ecology because it sits at the intersection of complex ecological and social questions.
 
@@ -24,7 +19,7 @@ For my MS in [Dr. Philip Higuera's PaleoEcology and Fire Ecology Lab](https://ww
 
 ##  Personal interests 
 
-My passion for exploring the natural world is what led me to science, and I enjoy a variety of methods for doing so: by foot, bike, ski, and on rock. I also enjoy the vibrant local and international food scene Madison.
+My passion for exploring the natural world is what led me to science, and I enjoy a variety of methods for doing so: by foot, bike, ski, and on rock. I am powered by good food, fresh coffee and hoppy beer.
 
 Before beginning graduate school, I spent six months living aboard a small sailboat in the south Pacific. You can [download "Ocean Wilderness", a collection of photographs and essays I produced on the experience](/assets/pdfs/OceanWilderness.pdf)
 
