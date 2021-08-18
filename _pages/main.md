@@ -28,6 +28,6 @@ feature_row:
     btn_label: "Learn more"     
 ---
 
-Welcome! Use the navigation links at the top to learn about my research, teaching, and background. Some of my recent work is highlighted below.
+Welcome! Use the navigation links at the top to learn about my research, teaching, and background. Some recent work is highlighted below.
 
 {% include feature_row %}
