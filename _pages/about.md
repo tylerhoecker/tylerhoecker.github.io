@@ -9,7 +9,7 @@ I am currently a Climate Adaptation Postdoctoral Scholar with the [Northwest Cli
 
 ##  Research interests 
 
-I earned my Ph.D. from the University of Wisconsin-Madison, where I worked in the [Landscape and Ecosystem Ecology Lab](http://landscape.zoology.wisc.edu/) under the supervision of Dr. Monica Turner. My dissertation investigated interactions between short-interval fires and topographic position on postfire regeneration, consequences of forest change for wildlife in the Greater Yellowstone, and shifts in tree composition after recent fires in Glacier National Park. Read more about these projects on the [Research page](https://tylerhoecker.github.io/research/).
+I earned my Ph.D. from the University of Wisconsin-Madison, where I worked in the [Landscape and Ecosystem Ecology Lab](http://landscape.zoology.wisc.edu/) under the supervision of Dr. Monica Turner. My dissertation investigated interactions between short-interval fires and topographic position on postfire regeneration, consequences of forest change for wildlife in the Greater Yellowstone, and shifts in tree composition after recent fires in Glacier National Park. Read more about these projects on the [Research page](/research/).
 
 Natural and human systems across the globe are changing at unprecedented rates. My research seeks to understand how fire -a key driver of material and energy cycling, species composition, and ecosystem function across much of North America’s forests- will shape the future of forest ecosystems and impact their role in broader coupled social-ecological systems. My work is focused on forests in western North America (Alaska's boreal forest and the US Northern Rockies), covering stand to landscape spatial scales and paleoecological to contemporary time scales.
 

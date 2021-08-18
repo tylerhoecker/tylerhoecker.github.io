@@ -2,7 +2,6 @@
 layout: single
 permalink: /wildlife/
 title: "Consequences of changing fire and climate for wildlife habitat"
-
 ---
 
 ## Biodiversity conservation during the Anthropocene relies on enduring habitat in protected areas 

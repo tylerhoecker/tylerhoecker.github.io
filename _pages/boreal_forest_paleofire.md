@@ -2,8 +2,6 @@
 layout: single
 permalink: /boreal_forest_paleofire/
 title: "Paleofire ecology in boreal Alaska"
-header:
-  image: 
 ---
 
 ## Climate and vegetation work synergistically to drive fire activity at centennial and landscape scales 

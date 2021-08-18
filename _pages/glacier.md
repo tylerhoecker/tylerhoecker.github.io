@@ -1,6 +1,6 @@
 ---
 layout: single
-permalink: /glacier/
+permalink: /research/glacier/
 title: "Fire-driven forest change in Glacier"
 ---
 

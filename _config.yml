@@ -26,8 +26,9 @@ repository               : "tylerhoecker/tylerhoecker.github.io"
 teaser                   : "/assets/images/nowitna.JPG"
 logo                     : "/assets/images/pyramid_logo.png"
 masthead_title           : ''
-# breadcrumbs            : false # true, false (default)
+breadcrumbs              : true # true, false (default)
 words_per_minute         : 200
+search                   : true
 comments:
   provider               : # false (default), "disqus", "discourse", "facebook", "staticman", "staticman_v2", "utterances", "custom"
   disqus:
