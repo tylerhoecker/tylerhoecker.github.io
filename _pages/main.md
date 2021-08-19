@@ -22,7 +22,7 @@ feature_row:
   - image_path: /assets/images/calipers.JPG
     title: "Short-interval reburns"
     excerpt: "Reburns amplify abiotic variation from topography"
-    url: "/seed_addition.md/"
+    url: "/seed_addition/"
     btn_class: "btn--primary"
     btn_label: "Read More" 
 ---
