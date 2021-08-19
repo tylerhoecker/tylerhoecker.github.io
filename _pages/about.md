@@ -1,6 +1,6 @@
 ---
 permalink: /about/
-title: "About"
+title: "Background"
 ---
 
 I study fire as a local catalyst of global climate change.
@@ -26,10 +26,15 @@ Before beginning graduate school, I spent six months living aboard a small sailb
 ## Contact
 
 Franke College of Forestry and Conservation
+
 University of Montana 
+
 32 Campus Drive
+
 Missoula, MT 59812
+
 Email: hoecker [at] wisc [dot] edu  
+
 Twitter: @tylerhoecker  
 
 
