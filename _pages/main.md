@@ -10,7 +10,7 @@ feature_row:
   - image_path: /assets/images/sprague_fire.jpg
     title: "Postfire regeneration in Glacier"
     excerpt: "Recent fires foreshadow potential shifts in subalpine forests"
-    url: "/glacier/"
+    url: "/research/glacier/"
     btn_class: "btn--primary"
     btn_label: "Read More"
   - image_path: /assets/images/niche_dimensions_concept.png
