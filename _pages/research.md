@@ -3,14 +3,23 @@ permalink: /research/
 title: "Research"
 ---
 
-## [Fire-driven changes in Glacier's forests](/research/glacier/)
+My [Google Scholar page](https://scholar.google.com/citations?user=Uwbc9w0AAAAJ&hl=en) is the most frequently updated list of my publications. Follow the links below for summaries of current and completed projects.
 
-## Anticipating fire's effects on wildlife habitat
+## Current projects
 
-## Topographic position and short-interval fires
+### [Predicting fire-catalyzed forest transisions in the Northwest]()
 
-## Seed dispersal
+### [Modeling future forests of Glacier]()
 
-## Landscape-scale paleofire in the Nowitna watershed
+## Completed projects
 
-## Spatiotemporal patterns of fire activity in Alaska during the Holocene
+### [Fire-driven changes in Glacier's forests](/research/glacier/)
+
+### [Anticipating fire's effects on wildlife habitat](/research/wildlife/)
+
+### [Reburns amplify abiotic variation from topography](/research/seed_addition/)
+
+### [Seed dispersal](https://ngill82.wixsite.com/gillecology/lodgepole-dispersal/)
+
+### [Paleofire in the Alaskan boreal forest](/research/boreal_forest_paleofire/)
+
