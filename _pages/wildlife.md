@@ -1,6 +1,6 @@
 ---
 layout: single
-permalink: /wildlife/
+permalink: /research/wildlife/
 title: "Consequences of changing fire and climate for wildlife habitat"
 ---
 
