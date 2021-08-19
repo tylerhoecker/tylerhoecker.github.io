@@ -4,7 +4,7 @@ permalink: /research/glacier/
 title: "Fire-driven forest change in Glacier"
 ---
 
-## Contrasting fires foreshadow shifts in mesic mixed-conifer forests of the US Northern Rockies
+### Contrasting fires foreshadow shifts in mesic mixed-conifer forests of the US Northern Rockies
 
 ![Changes in stand dominance after long- and short-interval fires](/assets/images/alluvial_plot.png)
 
