@@ -10,8 +10,8 @@ description: "Selected talks with recordings, organized symposia, and media cove
 
 - **Severity in shrublands: Measuring beneficial fire at scale in non-forest ecosystems.** Workshop with M. Koontz, K. Duffy, A. Latimer, M. North, and others. AFE Beneficial Fire Summit, San Diego, CA, December 2026.
 - **Opportunities for intentional fire use and opportunity costs of no action.** With K. O'Connor, C. Moran, M. Jaffe, M. Callahan, J. Campanella, and M. Thompson. North American Forest Ecology Workshop, Missoula, MT, 2026.
-- **Supporting strategic prefire planning with context-specific risk assessments.** With G. Ayres, J. Peeler, J. Stephens, K. Duffy, S. Gilbert, and K. O'Connor. Association for Fire Ecology, 2025.
-- **Opportunities for intentional fire use and opportunity costs of no action.** With K. O'Connor, C. Moran, M. Jaffe, M. Callahan, J. Campanella, and M. Thompson. Association for Fire Ecology, 2025.
+- **Supporting strategic prefire planning with context-specific risk assessments.** With G. Ayres, J. Peeler, J. Stephens, K. Duffy, S. Gilbert, and K. O'Connor. 11th International Fire Ecology and Management Congress, New Orleans, LA, 2025.
+- **Opportunities for intentional fire use and opportunity costs of no action.** With K. O'Connor, C. Moran, M. Jaffe, M. Callahan, J. Campanella, and M. Thompson. 11th International Fire Ecology and Management Congress, New Orleans, LA, 2025.
 - **Anticipating fire-driven transformation of conifer forests and pathways for stewardship.** 10th International Fire Ecology and Management Congress, Monterey, CA, 2023. Invited. [Slides](https://go.vibrantplanet.net/hubfs/AFE_2023_FireRegimeExposure.pptx.pdf)
 - **Widespread exposure to fire-regime change will transform conifer forests but ecosystem feedbacks may support persistence.** Ecological Society of America Annual Meeting, Portland, OR, 2023. Invited. [Recording](https://youtu.be/RXGUG14Q4e0?t=525)
 - **Short-interval high-severity reburns change the playing field for forest recovery.** With K. Braziunas. Northern Rockies Fire Science Network webinar, 2023. [Webinar](https://nrfirescience.org/resource/25473)

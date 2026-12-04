@@ -5,7 +5,7 @@ permalink: /
 author_profile: false
 header:
   overlay_color: "#3b3b3b"
-  overlay_filter: 0.35
+  overlay_filter: "linear-gradient(rgba(20, 18, 16, 0.55), rgba(20, 18, 16, 0.25))"
   overlay_image: /assets/images/fire_banner.jpg
 excerpt: "Wildfire and climate risk to communities and ecosystems"
 description: "Tyler Hoecker is a fire scientist at Pyrologix and Vibrant Planet working on wildfire and climate risk to communities and ecosystems in the western US."
