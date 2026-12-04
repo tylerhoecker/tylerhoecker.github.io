@@ -14,21 +14,21 @@ feature_row:
   - image_path: /assets/images/research/cwi_burn_days_maps.jpg
     alt: "Maps of prescribed-fire burn days in the Central Washington Initiative landscape"
     title: "Fire modeling for planning"
-    excerpt: "I run the fire simulations behind wildfire risk assessments for federal and state agencies, counties, and utilities: burn probability, fire intensity, and ember exposure, scored against observed fires. The same weather and fire-behavior models also define prescribed-fire windows. Across the 3.2-million-acre Central Washington Initiative landscape, an average location has 211 days a year with a burn window, but only 126 once mop-up and fire danger are accounted for, and 86 when crews are also free. *Pyrologix & Vibrant Planet*"
+    excerpt: "I develop and implement the analyses behind wildfire risk assessments for agencies, counties, and utilities: burn probability, fire behavior, and ember transmission, tested against observed fires. The same analyses of historical weather and fire-behavior modeling can be used to identify prescribed-fire windows. In central Washington, an average location has a burn window on 211 days a year, but only 86 once mop-up, fire danger, and crew availability are accounted for. *Pyrologix & Vibrant Planet*"
     url: "/research/risk/"
     btn_class: "btn--primary"
-    btn_label: "Wildfire risk"
+    btn_label: "Wildfire risk and fire planning"
   - image_path: /assets/images/research/gcb_vulnerability.jpg
     alt: "Map of ecological transformation vulnerability across the western US"
     title: "Alternative futures for western ecosystems"
-    excerpt: "Climate analogs project high or very high vulnerability to ecological transformation across 29% of the western US, nearly 1 million km². Subalpine forests could shrink by 54%. *Global Change Biology, 2026*"
+    excerpt: "Using climate analogs, we project high or very high vulnerability to ecological transformation across 29% of the western US, nearly 1 million km². Subalpine forest could contract by 54%. *Global Change Biology, 2026*"
     url: "https://doi.org/10.1111/gcb.70795"
     btn_class: "btn--primary"
     btn_label: "Read the paper"
   - image_path: /assets/images/research/cee_vulnerability.jpg
     alt: "Conifer forest vulnerability to fire-driven transformation by forest type"
     title: "Conifer forests under 2 °C of warming"
-    excerpt: "Fire regimes are projected to change across 65% of western US conifer forests, but mean burn severity is projected to decline across 63% of them because of feedbacks between fire frequency and forest productivity. *Communications Earth & Environment, 2023*"
+    excerpt: "Under 2 °C of warming, 65% of western US conifer forests are exposed to fire-regime change. Mean burn severity is likely to decline across 63% of them, a negative feedback as more frequent fire and lower productivity limit fuel accumulation. *Communications Earth & Environment, 2023*"
     url: "https://doi.org/10.1038/s43247-023-00954-8"
     btn_class: "btn--primary"
     btn_label: "Read the paper"
@@ -42,7 +42,7 @@ feature_row2:
     btn_label: "Talks & media"
 ---
 
-I'm a fire scientist at [Pyrologix](https://pyrologix.com) and [Vibrant Planet](https://www.vibrantplanet.net) in Missoula, Montana. I build fire simulation and risk models that estimate where wildfire exposes structures and where fire-regime change is likely to transform forests, and I validate them against observed fire perimeters and structure damage. Federal agencies and land managers use that work to plan fuel treatments and community protection. I trained as a landscape ecologist and have spent more than a decade on field and modeling research in the Northern Rockies, the Pacific Northwest, and Alaska.
+I'm a fire scientist at [Pyrologix](https://pyrologix.com) and [Vibrant Planet](https://www.vibrantplanet.net) in Missoula, Montana. I build wildfire and climate risk models using process-based simulation, field data, and statistical models. I test them against observations. Federal agencies and land managers use that work to plan fuel treatments and community protection. I trained as a landscape ecologist and have spent more than a decade on field and modeling research in the Northern Rockies, the Pacific Northwest, and Alaska.
 
 {% include feature_row %}
 

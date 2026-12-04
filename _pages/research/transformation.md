@@ -12,13 +12,15 @@ Warming will change western forests, but where and when fire turns that pressure
 
 ## Alternative futures for western ecosystems
 
-Climate-analog impact models compare vegetation between places with similar climates, so they can return more than one plausible future for a site. Under a mid-21st-century climate, we project high or very high vulnerability to ecological transformation across 29% of the western US, nearly 1 million km². Vulnerability varies a lot by vegetation group: 75% of alpine vegetation versus 6% of desert scrub. As vegetation shifts toward types suited to a drier climate, forested area could contract by 9% and subalpine forest by 54%. Elsewhere, trajectories are uncertain. Dry forests, for example, could be held in place with thinning and intentional fire.
+Climate-analog impact models compare vegetation between places with similar climates, so they can return more than one plausible future for a site. Under a mid-21st-century climate, we project high or very high vulnerability to ecological transformation across 29% of the western US, nearly 1 million km². Vulnerability differs sharply among vegetation groups, from 75% of alpine vegetation to 6% of desert scrub. As vegetation shifts toward types suited to a drier climate, forested area could contract by 9% and subalpine forest by 54%. Elsewhere, trajectories are uncertain. Dry forests, for example, could be held in place with thinning and intentional fire. The projections are mapped in the [Vegetation Futures Tool](https://vegetationfutures.org/), and the Vibrant Planet Data Commons [data story](https://www.vpdatacommons.org/data-story/climate-analogs) explains how the climate-analog method works.
 
 {% include figure image_path="/assets/images/research/gcb_vulnerability.jpg" alt="Map of ecological transformation vulnerability across the western US and vulnerability distributions by vegetation group" caption="Ecological transformation vulnerability across the western US (A) and by vegetation group (B). From Hoecker et al. 2026, Global Change Biology, CC BY." %}
 
+{% include figure image_path="/assets/images/research/vegetation_futures_tool.jpg" alt="Screenshot of the Vegetation Futures Tool showing projected mid-century vegetation across the western US" caption="The [Vegetation Futures Tool](https://vegetationfutures.org/) maps current and projected vegetation for any area a user draws or uploads. Image: Northwest Climate Adaptation Science Center." %}
+
 ## Conifer forests under 2 °C of warming
 
-We measured exposure to fire-regime change as the climate-analog distance between today's fire frequency, burn severity, and productivity and what a 2 °C-warmer climate would support. 65% of western US conifer forests are exposed. Mean burn severity is projected to decline across 63% of them, because of feedbacks between fire frequency and forest productivity. Forests may adapt to the new regimes, but their trajectories remain uncertain.
+We measured exposure to fire-regime change as the climate-analog distance between today's fire frequency, burn severity, and productivity and what a 2 °C-warmer climate would support. 65% of western US conifer forests are exposed. Mean burn severity is projected to decline across 63% of them, because of feedbacks between fire frequency and forest productivity. Those feedbacks may let many forests persist in a different form. Which ones, and in what form, is unresolved.
 
 {% include figure image_path="/assets/images/research/cee_vulnerability.jpg" alt="Bar chart and map of conifer forest vulnerability by exposure and fire resistance" caption="Firesheds classed by exposure to fire-regime change and the fire resistance of their dominant conifers. From Hoecker et al. 2023, Communications Earth & Environment, CC BY." %}
 
@@ -30,7 +32,7 @@ Species distribution models based only on climate can misrepresent future habita
 
 ## Related work
 
-I also contribute to work on fire-regime departures across western forests, projected shifts in Oregon's vegetation zones, forest change in Greater Yellowstone, and the gap between reforestation needs and nursery capacity in the western US. TopoTerra, a high-resolution climatic water balance dataset for the western US, supports much of this work.
+I also contribute to work on fire-regime departures across western forests, projected shifts in Oregon's vegetation zones, forest change in Greater Yellowstone, and the gap between reforestation needs and nursery capacity in the western US. [TopoTerra](https://doi.org/10.17605/OSF.IO/W6JVK), a high-resolution climatic water balance dataset for the western US, supports much of this work.
 
 ## Publications
 

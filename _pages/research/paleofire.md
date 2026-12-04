@@ -20,7 +20,7 @@ We reconstructed fire from seven lake-sediment charcoal records spanning 1550 to
 
 ## Holocene fire across Alaska
 
-We synthesized 27 published charcoal records from four Alaskan ecoregions. Biomass burning and fire frequency rose with the expansion of black spruce 6,000 to 4,000 years ago, and burning increased during warm periods. Burning in the last century exceeds Holocene maxima across much of Alaska. Fire was not synchronous across regions for long periods, which suggests the boreal forest has been broadly resilient to extensive fire. That resilience does not rule out novel responses to 21st-century change.
+We synthesized 27 published charcoal records from four Alaskan ecoregions. Biomass burning and fire frequency rose with the expansion of black spruce 6,000 to 4,000 years ago, and burning increased during warm periods. Burning in the last century exceeds anything in the past 8,000 years across much of Alaska. Fire was not synchronous across regions for long periods, which suggests the boreal forest has been broadly resilient to extensive fire. That resilience does not rule out novel responses to 21st-century change.
 
 ## Publications
 

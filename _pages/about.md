@@ -14,8 +14,6 @@ I earned my Ph.D. in Integrative Biology at the University of Wisconsin–Madiso
 
 Science can tell us which forests are likely to change and which homes are most exposed. Deciding what to protect, and what to let go, is up to the people who live with the outcome.
 
-Outside work I get around by foot, bike, ski, and on rock. I also chair Missoula's Open Space Advisory Committee.
-
 {% comment %} TODO: add CV link once the 2026 PDF (without address and phone) is in /assets/pdfs/ {% endcomment %}
 
 ## Positions

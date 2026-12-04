@@ -1,10 +1,10 @@
 ---
 permalink: /contact/
 title: "Contact"
-description: "Get in touch with Tyler Hoecker about wildfire risk, fire ecology, collaborations, or speaking."
+description: "Get in touch with Tyler Hoecker about his research, data access, collaborations, or speaking."
 ---
 
-Questions about the research, data, collaborations, or speaking? Send a note and I'll get back to you.
+Questions about my research, using or accessing the data and code behind it, collaborations, or speaking? Send a note and I'll get back to you.
 
 {% if site.contact_form_endpoint %}
 <form class="contact-form" action="{{ site.contact_form_endpoint }}" method="POST">

@@ -25,9 +25,9 @@ Glacier National Park holds tree species from Rocky Mountain, Pacific Northwest,
 
 {% include figure image_path="/assets/images/met_station.JPG" alt="Soil microclimate station in a reburned subalpine forest" caption="Monitoring soil microclimate in a short-interval reburn, Greater Yellowstone." %}
 
-## Seed dispersal after reburns
+## From drivers to postfire management
 
-Seed supply sets the ceiling on recovery. With Nathan Gill and Monica Turner, we found that lodgepole pine seed travels only a short distance from surviving trees, especially after short-interval, high-severity fire.
+Seed supply sets the ceiling on recovery. With Nathan Gill and Monica Turner, we found that lodgepole pine seed travels only a short distance from surviving trees, especially after short-interval, high-severity fire. Knowing which constraint binds where, seed supply in one stand and hot, dry soils on the next slope, helps managers decide where planting is worth the cost and where natural regeneration is likely. It also sets expectations for how fast ecosystem functions such as carbon storage will recover, and where they may not return to prefire levels.
 
 ## Publications
 
