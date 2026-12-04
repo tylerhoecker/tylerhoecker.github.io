@@ -1,0 +1,474 @@
+[
+  {
+    "id": "W7134276471",
+    "title": "Alternative future vegetation pathways reveal potential transformations of western US ecosystems",
+    "authors": [
+      "Hoecker, T. J.",
+      "Davis, K. T.",
+      "Littlefield, C. E.",
+      "Chandler, J.",
+      "Parks, S. A.",
+      "Maguire, A. J.",
+      "Kemp, K. B.",
+      "Yegorova, S.",
+      "Dobrowski, S. Z."
+    ],
+    "year": 2026,
+    "venue": "Global Change Biology",
+    "volume": "32",
+    "issue": "3",
+    "pages": "e70795",
+    "doi": "10.1111/gcb.70795",
+    "oa_url": "https://doi.org/10.1111/gcb.70795",
+    "category": "article",
+    "first_author": true
+  },
+  {
+    "id": "W7127902167",
+    "title": "Beyond average: a new approach to calculating fire regime departures applied to Western United States forests",
+    "authors": [
+      "Chandler, J.",
+      "Parks, S. A.",
+      "Hoecker, T. J.",
+      "Cansler, C. A.",
+      "Dobrowski, S. Z."
+    ],
+    "year": 2026,
+    "venue": "Fire Ecology",
+    "volume": "22",
+    "issue": "1",
+    "pages": "23",
+    "doi": "10.1186/s42408-026-00447-x",
+    "oa_url": "https://doi.org/10.1186/s42408-026-00447-x",
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "id": "W7163695392",
+    "title": "Predictive performance of wildfire structure exposure modeling in the western US",
+    "authors": [
+      "Hoecker, T. J.",
+      "Thompson, M.",
+      "Young, B.",
+      "Scott, J. H.",
+      "Moran, C.",
+      "Wilson, K.",
+      "Arkin, J.",
+      "Callahan, M. N."
+    ],
+    "year": 2026,
+    "venue": "EarthArXiv",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.31223/x5b78z",
+    "oa_url": "https://eartharxiv.org/repository/object/13383/download/23585/",
+    "category": "preprint",
+    "first_author": true
+  },
+  {
+    "id": "W7117542802",
+    "title": "A collaborative, cloud-based decision support system for structured wildfire risk mitigation planning",
+    "authors": [
+      "Safford, H. D.",
+      "Miller, C.",
+      "Perrot, D.",
+      "Gilbert, S. L.",
+      "Hoecker, T. J.",
+      "Koontz, M.",
+      "Kornhauser, K.",
+      "Thompson, M.",
+      "Shannon, J. P.",
+      "et al. (13 authors)"
+    ],
+    "year": 2025,
+    "venue": "Ecological Modelling",
+    "volume": "514",
+    "issue": null,
+    "pages": "111464",
+    "doi": "10.1016/j.ecolmodel.2025.111464",
+    "oa_url": "https://doi.org/10.1016/j.ecolmodel.2025.111464",
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "id": "W4417221272",
+    "title": "Changing climate may drive large shifts in vegetation zones of Oregon, USA",
+    "authors": [
+      "Yegorova, S.",
+      "Dobrowski, S. Z.",
+      "Parks, S. A.",
+      "Davis, K. T.",
+      "Metlen, K. L.",
+      "Haugo, R. D.",
+      "Timberlake, T. J.",
+      "Hoecker, T. J.",
+      "Kemp, K. B.",
+      "et al. (14 authors)"
+    ],
+    "year": 2025,
+    "venue": "Frontiers in Forests and Global Change",
+    "volume": "8",
+    "issue": null,
+    "pages": "1637821",
+    "doi": "10.3389/ffgc.2025.1637821",
+    "oa_url": "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2025.1637821/pdf",
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "id": "W7115744832",
+    "title": "Data from: Changing climate may drive large shifts in vegetation zones of Oregon, USA",
+    "authors": [
+      "Yegorova, S.",
+      "Dobrowski, S. Z.",
+      "Parks, S. A.",
+      "Kimberley, D.",
+      "Metlen, K. L.",
+      "Haugo, R. D.",
+      "Thomas, T.",
+      "Hoecker, T. J.",
+      "Kerry, K.",
+      "et al. (14 authors)"
+    ],
+    "year": 2025,
+    "venue": "Dryad",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.5061/dryad.pzgmsbd20",
+    "oa_url": "https://doi.org/10.5061/dryad.pzgmsbd20",
+    "category": "dataset",
+    "first_author": false
+  },
+  {
+    "id": "W4410714771",
+    "title": "Ecological scenarios: Embracing ecological uncertainty in an era of global change",
+    "authors": [
+      "Clark‐Wolf, K.",
+      "Moss, W. E.",
+      "Miller, B. W.",
+      "Rangwala, I.",
+      "Sofaer, H. R.",
+      "Schuurman, G. W.",
+      "Magness, D. R.",
+      "Symstad, A. J.",
+      "Coop, J. D.",
+      "…",
+      "Hoecker, T. J.",
+      "et al. (21 authors)"
+    ],
+    "year": 2025,
+    "venue": "Ecosphere",
+    "volume": "16",
+    "issue": "5",
+    "pages": "e70278",
+    "doi": "10.1002/ecs2.70278",
+    "oa_url": "https://doi.org/10.1002/ecs2.70278",
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "title": "TopoTerra: High-resolution climatic water balance data for the Western US",
+    "authors": [
+      "Hoecker, T. J.",
+      "Parks, S. A.",
+      "Chandler, J.",
+      "Holden, Z. A.",
+      "Davis, K.",
+      "Littlefield, C.",
+      "Dobrowski, S. Z."
+    ],
+    "year": 2025,
+    "venue": "OSF",
+    "doi": "10.17605/OSF.IO/W6JVK",
+    "category": "dataset",
+    "id": "x-topoterra",
+    "first_author": true
+  },
+  {
+    "id": "W4400014898",
+    "title": "A fire-use decision model to improve the United States’ wildfire management and support climate change adaptation",
+    "authors": [
+      "Russell, A.",
+      "Fontana, N. M.",
+      "Hoecker, T. J.",
+      "Kamanu, A.",
+      "Majumder, R.",
+      "Stephens, J. J.",
+      "Young, A. M.",
+      "Cravens, A. E.",
+      "Giardina, C. P.",
+      "et al. (12 authors)"
+    ],
+    "year": 2024,
+    "venue": "Cell Reports Sustainability",
+    "volume": "1",
+    "issue": "6",
+    "pages": "100125",
+    "doi": "10.1016/j.crsus.2024.100125",
+    "oa_url": "https://doi.org/10.1016/j.crsus.2024.100125",
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "id": "W4400101911",
+    "title": "Parameters of 150 temperate and boreal tree species and provenances for an individual-based forest landscape and disturbance model",
+    "authors": [
+      "Thom, D.",
+      "Rammer, W.",
+      "Albrich, K.",
+      "Braziunas, K. H.",
+      "Dobor, L.",
+      "Dollinger, C.",
+      "Hansen, W. D.",
+      "Harvey, B. J.",
+      "Hlásny, T.",
+      "…",
+      "Hoecker, T. J.",
+      "et al. (25 authors)"
+    ],
+    "year": 2024,
+    "venue": "Data in Brief",
+    "volume": "55",
+    "issue": null,
+    "pages": "110662",
+    "doi": "10.1016/j.dib.2024.110662",
+    "oa_url": "https://doi.org/10.1016/j.dib.2024.110662",
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "id": "W4399134650",
+    "title": "‘Mind the Gap’—reforestation needs vs. reforestation capacity in the western United States",
+    "authors": [
+      "Dobrowski, S. Z.",
+      "Aghai, M. M.",
+      "Chichilnisky du Lac, A.",
+      "Downer, R.",
+      "Fargione, J.",
+      "Haase, D. L.",
+      "Hoecker, T. J.",
+      "Kildisheva, O. A.",
+      "Murdoch, A.",
+      "et al. (22 authors)"
+    ],
+    "year": 2024,
+    "venue": "Frontiers in Forests and Global Change",
+    "volume": "7",
+    "issue": null,
+    "pages": "1402124",
+    "doi": "10.3389/ffgc.2024.1402124",
+    "oa_url": "https://www.frontiersin.org/articles/10.3389/ffgc.2024.1402124/pdf?isPublishedV2=False",
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "id": "W4393781454",
+    "title": "Data from Widespread exposure to altered fire regimes under 2°C warming is projected to transform conifer forests of the Western United States",
+    "authors": [
+      "Hoecker, T. J."
+    ],
+    "year": 2023,
+    "venue": "Zenodo",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": "10.5281/zenodo.8206100",
+    "oa_url": "https://zenodo.org/record/8206101",
+    "category": "dataset",
+    "first_author": true
+  },
+  {
+    "id": "W4386070357",
+    "title": "Widespread exposure to altered fire regimes under 2 °C warming is projected to transform conifer forests of the Western United States",
+    "authors": [
+      "Hoecker, T. J.",
+      "Parks, S. A.",
+      "Krosby, M.",
+      "Dobrowski, S. Z."
+    ],
+    "year": 2023,
+    "venue": "Communications Earth & Environment",
+    "volume": "4",
+    "issue": "1",
+    "pages": "295",
+    "doi": "10.1038/s43247-023-00954-8",
+    "oa_url": "https://www.nature.com/articles/s43247-023-00954-8.pdf",
+    "category": "article",
+    "first_author": true
+  },
+  {
+    "id": "W3209797802",
+    "title": "A short-interval reburn catalyzes departures from historical structure and composition in a mesic mixed-conifer forest",
+    "authors": [
+      "Hoecker, T. J.",
+      "Turner, M. G."
+    ],
+    "year": 2022,
+    "venue": "Forest Ecology and Management",
+    "volume": "504",
+    "issue": null,
+    "pages": "119814",
+    "doi": "10.1016/j.foreco.2021.119814",
+    "oa_url": null,
+    "category": "article",
+    "first_author": true
+  },
+  {
+    "id": "W4206100364",
+    "title": "Combined effects of climate and fire‐driven vegetation change constrain the distributions of forest vertebrates during the 21st century",
+    "authors": [
+      "Hoecker, T. J.",
+      "Turner, M. G."
+    ],
+    "year": 2022,
+    "venue": "Diversity and Distributions",
+    "volume": "28",
+    "issue": "4",
+    "pages": "727–744",
+    "doi": "10.1111/ddi.13470",
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ddi.13470",
+    "category": "article",
+    "first_author": true
+  },
+  {
+    "title": "Short-interval high-severity reburns change the playing field for forest recovery",
+    "authors": [
+      "Hoecker, T. J.",
+      "Turner, M. G."
+    ],
+    "year": 2022,
+    "venue": "Northern Rockies Fire Science Network, Science Brief No. 14",
+    "url": "https://www.nrfirescience.org/sites/default/files/NRFSN_ResearchBrief14_Reburns_Final.pdf",
+    "category": "report",
+    "id": "x-nrfsn",
+    "first_author": true
+  },
+  {
+    "title": "Anticipating subalpine landscapes of the future: Responses to climate and fire-regime change in the northern US Rocky Mountains",
+    "authors": [
+      "Hoecker, T. J."
+    ],
+    "year": 2021,
+    "venue": "Ph.D. dissertation, University of Wisconsin–Madison",
+    "category": "thesis",
+    "id": "x-phd",
+    "first_author": true
+  },
+  {
+    "id": "W3203837163",
+    "title": "The magnitude, direction, and tempo of forest change in Greater Yellowstone in a warmer world with more fire",
+    "authors": [
+      "Turner, M. G.",
+      "Braziunas, K. H.",
+      "Hansen, W. D.",
+      "Hoecker, T. J.",
+      "Rammer, W.",
+      "Ratajczak, Z.",
+      "Westerling, A. L.",
+      "Seidl, R."
+    ],
+    "year": 2021,
+    "venue": "Ecological Monographs",
+    "volume": "92",
+    "issue": "1",
+    "pages": "e01485",
+    "doi": "10.1002/ecm.1485",
+    "oa_url": null,
+    "category": "article",
+    "first_author": false
+  },
+  {
+    "id": "W3083852325",
+    "title": "The propagule doesn’t fall far from the tree, especially after short‐interval, high‐severity fire",
+    "authors": [
+      "Gill, N. S.",
+      "Hoecker, T. J.",
+      "Turner, M. G."
+    ],
+    "year": 2021,
+    "venue": "Ecology",
+    "volume": "102",
+    "issue": "1",
+    "pages": "e03194",
+    "doi": "10.1002/ecy.3194",
+    "oa_url": null,
+    "category": "article",
+    "pdf": "/assets/pdfs/Gill_etal2020Ecology_Propagule.pdf",
+    "first_author": false
+  },
+  {
+    "id": "W3023138125",
+    "title": "Arctic and boreal paleofire records reveal drivers of fire activity and departures from Holocene variability",
+    "authors": [
+      "Hoecker, T. J.",
+      "Higuera, P. E.",
+      "Kelly, R.",
+      "Hu, F. S."
+    ],
+    "year": 2020,
+    "venue": "Ecology",
+    "volume": "101",
+    "issue": "9",
+    "pages": "e03096",
+    "doi": "10.1002/ecy.3096",
+    "oa_url": null,
+    "category": "article",
+    "pdf": "/assets/pdfs/Hoecker_etal_2020_Ecology.pdf",
+    "first_author": true
+  },
+  {
+    "id": "W3082395102",
+    "title": "Topographic position amplifies consequences of short-interval stand-replacing fires on postfire tree establishment in subalpine conifer forests",
+    "authors": [
+      "Hoecker, T. J.",
+      "Hansen, W. D.",
+      "Turner, M. G."
+    ],
+    "year": 2020,
+    "venue": "Forest Ecology and Management",
+    "volume": "478",
+    "issue": null,
+    "pages": "118523",
+    "doi": "10.1016/j.foreco.2020.118523",
+    "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0378112720312925",
+    "category": "article",
+    "pdf": "/assets/pdfs/Hoecker_etal_2020_FEM.pdf",
+    "first_author": true
+  },
+  {
+    "id": "W2911018985",
+    "title": "Forest succession and climate variability interacted to control fire activity over the last four centuries in an Alaskan boreal landscape",
+    "authors": [
+      "Hoecker, T. J.",
+      "Higuera, P. E."
+    ],
+    "year": 2019,
+    "venue": "Landscape Ecology",
+    "volume": "34",
+    "issue": "2",
+    "pages": "227–241",
+    "doi": "10.1007/s10980-018-00766-8",
+    "oa_url": null,
+    "category": "article",
+    "pdf": "/assets/pdfs/Hoecker_etal_2019_Land_Ecol.pdf",
+    "first_author": true
+  },
+  {
+    "id": "W2745741407",
+    "title": "Understanding patterns and drivers of Alaskan fire-regime variability across spatial and temporal scales",
+    "authors": [
+      "Hoecker, T. J."
+    ],
+    "year": 2017,
+    "venue": "M.S. thesis, University of Montana",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "doi": null,
+    "oa_url": "https://scholarworks.umt.edu/context/etd/article/12045/viewcontent/Hoecker_2017_MS_Thesis_UM_SystemsEcology.pdf",
+    "category": "thesis",
+    "first_author": true
+  }
+]

@@ -12,3 +12,9 @@ example/_site
 Gemfile.lock
 node_modules
 npm-debug.log*
+vendor
+.jekyll-cache
+.claude
+scratch_figs
+SITE_PLAN.md
+photo_options*.jpg

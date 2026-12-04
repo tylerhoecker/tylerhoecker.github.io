@@ -4,5 +4,13 @@
 
 @charset "utf-8";
 
-@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
-@import "minimal-mistakes"; // main partials
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+.pub { margin: 0 0 0.9em 0; padding-left: 1.2em; text-indent: -1.2em; font-size: 0.9em; }
+.feature__item .archive__item-excerpt { font-size: 0.85em; }
+
+.contact-form { max-width: 36em; }
+.contact-form label { display: block; margin-top: 0.8em; font-weight: bold; font-size: 0.85em; }
+.contact-form input, .contact-form textarea { width: 100%; margin-bottom: 0.3em; }
+.contact-form button { margin-top: 1em; }

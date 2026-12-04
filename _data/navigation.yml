@@ -1,12 +1,11 @@
-# main links
 main:
   - title: "Research"
     url: /research/
-  - title: "Teaching"
-    url: /teaching/
-  - title: "Background"
+  - title: "Publications"
+    url: /publications/
+  - title: "Talks & media"
+    url: /talks/
+  - title: "About"
     url: /about/
-  # - title: "Sample Collections"
-  #   url: /collection-archive/
-  # - title: "Sitemap"
-  #   url: /sitemap/
+  - title: "Contact"
+    url: /contact/

@@ -1,35 +1,39 @@
 ---
 permalink: /publications/
 title: "Publications"
-#excerpt: ""
-last_modified_at: 2019-03-10T20:23:03-05:00
-#toc: true
-references:
-- id: hoecker2019
-  title: Forest succession and climate variability interacted to control fire activity over the last four centuries in an Alaskan boreal landscape
-  author:
-  - family: Hoecker
-    given: Tyler J.
-  container-title: Landscape Ecology
-  volume: 0
-  URL: 'http://doi.org/10.1007/s10980-018-00766-8/'
-  DOI: 10.1007/s10980-018-00766-8/
-  issue: 
-  publisher: Springer
-  page: 
-  type: article-journal
-  issued:
-    year: 2019
-    month: 1
-
-
+description: "Peer-reviewed articles, preprints, datasets, and reports by Tyler Hoecker on wildfire risk, fire ecology, and forest change."
+toc: true
+toc_label: "Sections"
 ---
-Hoecker, T. J., W. D. Hansen, and M. G. Turner. Landscape position amplifies consequences of short-interval stand-replacing fires on postfire tree establishment in subalpine conifer forests. In Prep.
 
-Hoecker, T. J., P. E. Higuera, R. Kelly, and F. S. Hu. Arctic and boreal paleofire records reveal drivers of fire activity and departures from Holocene variability. In Review. 
+Also on [Google Scholar](https://scholar.google.com/citations?user=wblFkoYAAAAJ) and [ORCID](https://orcid.org/0000-0001-8680-8809).
 
-Gill, N.S., T.J. Hoecker and M.G. Turner. (In prep). The propagule doesn't fall far from the tree, especially after short-interval fire. In Review.
+{% assign pubs = site.data.publications %}
 
-Hoecker, T. J. and P. E. Higuera. 2019. Forest succession and climate variability interacted to control fire activity over the last four centuries in an Alaskan boreal landscape. Landscape Ecology 34.2:227–41. https://doi.org/10.1007/s10980-018-00766-8. [PDF](/assets/pdfs/Hoecker_etal_2019_Land_Ecol.pdf)
+## Peer-reviewed articles
 
+{% assign articles = pubs | where: "category", "article" | group_by: "year" %}
+{% for g in articles %}
+### {{ g.name }}
+{% for p in g.items %}{% include pub.html pub=p %}{% endfor %}
+{% endfor %}
 
+## Preprints
+
+{% for p in pubs %}{% if p.category == "preprint" %}{% include pub.html pub=p %}{% endif %}{% endfor %}
+
+## Datasets
+
+{% for p in pubs %}{% if p.category == "dataset" %}{% include pub.html pub=p %}{% endif %}{% endfor %}
+
+## Reports and briefs
+
+{% for p in pubs %}{% if p.category == "report" %}{% include pub.html pub=p %}{% endif %}{% endfor %}
+
+## Theses
+
+{% for p in pubs %}{% if p.category == "thesis" %}{% include pub.html pub=p %}{% endif %}{% endfor %}
+
+## Code
+
+My code is on [GitHub](https://github.com/tylerhoecker).

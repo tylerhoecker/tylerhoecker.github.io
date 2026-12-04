@@ -1,0 +1,96 @@
+{
+  "_readme": "Edit this file, then run: python3 scripts/update_pubs.py. Keys under 'overrides' are OpenAlex work IDs (W...).",
+  "openalex_author": "A5021439073",
+  "self_name": "Hoecker",
+  "max_authors": 10,
+  "exclude": {
+    "W7131383369": "OSF preprint of the published GCB paper",
+    "W4410460835": "SSRN preprint of the published Ecological Modelling paper",
+    "W4403741866": "Research Square preprint of the published Fire Ecology paper",
+    "W2989839772": "conference abstract",
+    "W3165551882": "conference abstract",
+    "W3199362061": "conference abstract",
+    "W7148198206": "pending decision: 'Projected Annual Data' (OSF)"
+  },
+  "overrides": {
+    "W7134276471": {
+      "title": "Alternative future vegetation pathways reveal potential transformations of western US ecosystems"
+    },
+    "W3083852325": {
+      "year": 2021,
+      "pdf": "/assets/pdfs/Gill_etal2020Ecology_Propagule.pdf"
+    },
+    "W3209797802": {
+      "year": 2022
+    },
+    "W4400101911": {
+      "category": "article"
+    },
+    "W2745741407": {
+      "category": "thesis",
+      "venue": "M.S. thesis, University of Montana"
+    },
+    "W7163695392": {
+      "venue": "EarthArXiv"
+    },
+    "W4393781454": {
+      "venue": "Zenodo"
+    },
+    "W7115744832": {
+      "venue": "Dryad"
+    },
+    "W2911018985": {
+      "pdf": "/assets/pdfs/Hoecker_etal_2019_Land_Ecol.pdf"
+    },
+    "W3023138125": {
+      "pdf": "/assets/pdfs/Hoecker_etal_2020_Ecology.pdf"
+    },
+    "W3082395102": {
+      "pdf": "/assets/pdfs/Hoecker_etal_2020_FEM.pdf"
+    }
+  },
+  "extra": [
+    {
+      "title": "Anticipating subalpine landscapes of the future: Responses to climate and fire-regime change in the northern US Rocky Mountains",
+      "authors": [
+        "Hoecker, T. J."
+      ],
+      "year": 2021,
+      "venue": "Ph.D. dissertation, University of Wisconsin–Madison",
+      "category": "thesis",
+      "id": "x-phd"
+    },
+    {
+      "title": "TopoTerra: High-resolution climatic water balance data for the Western US",
+      "authors": [
+        "Hoecker, T. J.",
+        "Parks, S. A.",
+        "Chandler, J.",
+        "Holden, Z. A.",
+        "Davis, K.",
+        "Littlefield, C.",
+        "Dobrowski, S. Z."
+      ],
+      "year": 2025,
+      "venue": "OSF",
+      "doi": "10.17605/OSF.IO/W6JVK",
+      "category": "dataset",
+      "id": "x-topoterra"
+    },
+    {
+      "title": "Short-interval high-severity reburns change the playing field for forest recovery",
+      "authors": [
+        "Hoecker, T. J.",
+        "Turner, M. G."
+      ],
+      "year": 2022,
+      "venue": "Northern Rockies Fire Science Network, Science Brief No. 14",
+      "url": "https://www.nrfirescience.org/sites/default/files/NRFSN_ResearchBrief14_Reburns_Final.pdf",
+      "category": "report",
+      "id": "x-nrfsn"
+    }
+  ],
+  "name_fixes": {
+    "du, A. C.": "Chichilnisky du Lac, A."
+  }
+}

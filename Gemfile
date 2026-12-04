@@ -1,3 +1,7 @@
 source "https://rubygems.org"
-gem "jekyll"
-gem "minimal-mistakes-jekyll"
+
+# Matches the GitHub Pages build environment
+gem "github-pages", group: :jekyll_plugins
+gem "jekyll-include-cache", group: :jekyll_plugins
+gem "webrick"
+gem "faraday-retry"

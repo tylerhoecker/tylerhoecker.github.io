@@ -1,0 +1,37 @@
+---
+permalink: /research/transformation/
+title: "Fire-driven ecological transformation"
+description: "Climate analogs and simulation models of where fire and warming are likely to transform western US forests and other ecosystems."
+redirect_from:
+  - /research/wildlife/
+header:
+  teaser: /assets/images/research/gcb_vulnerability.jpg
+---
+
+Warming will change western forests, but where and when fire turns that pressure into abrupt change remains uncertain. I use climate analogs and simulation models to map where transformation is likely and where the trajectory is still open. The open places are where management can still change the outcome.
+
+## Alternative futures for western ecosystems
+
+Climate-analog impact models compare vegetation between places with similar climates, so they can return more than one plausible future for a site. Under a mid-21st-century climate, we project high or very high vulnerability to ecological transformation across 29% of the western US, nearly 1 million km². Vulnerability varies a lot by vegetation group: 75% of alpine vegetation versus 6% of desert scrub. As vegetation shifts toward types suited to a drier climate, forested area could contract by 9% and subalpine forest by 54%. Elsewhere, trajectories are uncertain. Dry forests, for example, could be held in place with thinning and intentional fire.
+
+{% include figure image_path="/assets/images/research/gcb_vulnerability.jpg" alt="Map of ecological transformation vulnerability across the western US and vulnerability distributions by vegetation group" caption="Ecological transformation vulnerability across the western US (A) and by vegetation group (B). From Hoecker et al. 2026, Global Change Biology, CC BY." %}
+
+## Conifer forests under 2 °C of warming
+
+We measured exposure to fire-regime change as the climate-analog distance between today's fire frequency, burn severity, and productivity and what a 2 °C-warmer climate would support. 65% of western US conifer forests are exposed. Mean burn severity is projected to decline across 63% of them, because of feedbacks between fire frequency and forest productivity. Forests may adapt to the new regimes, but their trajectories remain uncertain.
+
+{% include figure image_path="/assets/images/research/cee_vulnerability.jpg" alt="Bar chart and map of conifer forest vulnerability by exposure and fire resistance" caption="Firesheds classed by exposure to fire-regime change and the fire resistance of their dominant conifers. From Hoecker et al. 2023, Communications Earth & Environment, CC BY." %}
+
+## Fire, climate, and wildlife habitat in Greater Yellowstone
+
+![Study landscapes, recent fires, and historical climate suitability for each species](/assets/images/Fig_1_study_area_map_nps.jpg)
+
+Species distribution models based only on climate can misrepresent future habitat where disturbance is changing vegetation faster than climate alone would. We combined climate suitability with a forest landscape model of fire and forest change for three species. Suitable forest structure for the Black-backed Woodpecker expanded up to 30-fold in dry scenarios with more fire. Suitable vegetation for American marten fell more than 80% as fire removed mature forest. Red squirrel habitat persisted but became smaller and more fragmented.
+
+## Related work
+
+I also contribute to work on fire-regime departures across western forests, projected shifts in Oregon's vegetation zones, forest change in Greater Yellowstone, and the gap between reforestation needs and nursery capacity in the western US. TopoTerra, a high-resolution climatic water balance dataset for the western US, supports much of this work.
+
+## Publications
+
+{% include pub-list.html ids="W7134276471,W7127902167,W4417221272,W4410714771,W4399134650,W4400101911,W4386070357,W4206100364,W3203837163,x-topoterra,W4393781454,W7115744832" %}

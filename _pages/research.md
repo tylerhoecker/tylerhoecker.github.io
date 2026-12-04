@@ -1,25 +1,23 @@
 ---
 permalink: /research/
 title: "Research"
+description: "Research themes: wildfire risk to communities, fire-driven ecological transformation, postfire regeneration, and paleofire in boreal Alaska."
 ---
 
-My [Google Scholar page](https://scholar.google.com/citations?user=Uwbc9w0AAAAJ&hl=en) is the most frequently updated list of my publications. Follow the links below for summaries of current and completed projects.
+Four themes run through my work. Each page summarizes the main findings and lists the papers behind them. The full list is on the [Publications](/publications/) page.
 
-## Current projects
+## [Wildfire risk to communities](/research/risk/)
 
-### [Predicting fire-catalyzed forest transisions in the Northwest]()
+Agencies use risk models to decide where to spend mitigation money, but few of those models have been checked against later fires. I build structure exposure and risk models, measure how well they predict what burns, and use the same fire-behavior and weather models to describe fire in the season a manager is planning for, including when it is safe to burn on purpose.
 
-### [Modeling future forests of Glacier]()
+## [Fire-driven ecological transformation](/research/transformation/)
 
-## Completed projects
+Warming will change western forests, but where and when fire turns that pressure into abrupt change remains uncertain. I use climate analogs and simulation models to map where transformation is likely and where the trajectory is still open.
 
-### [Fire-driven changes in Glacier's forests](/research/glacier/)
+## [Postfire regeneration and short-interval fire](/research/regeneration/)
 
-### [Anticipating fire's effects on wildlife habitat](/research/wildlife/)
+Subalpine forests evolved with fires 100 to 300 years apart, but reburns within a few decades are becoming common. Field work in Yellowstone and Glacier shows that topography and seed supply decide whether trees come back.
 
-### [Reburns amplify abiotic variation from topography](/research/seed_addition/)
+## [Paleofire in boreal Alaska](/research/paleofire/)
 
-### [Seed dispersal](https://ngill82.wixsite.com/gillecology/lodgepole-dispersal/)
-
-### [Paleofire in the Alaskan boreal forest](/research/boreal_forest_paleofire/)
-
+Lake-sediment charcoal shows how climate and vegetation controlled fire in Alaska over centuries to millennia, and puts recent burning in context.

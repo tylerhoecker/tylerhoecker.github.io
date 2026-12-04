@@ -1,40 +1,41 @@
 ---
 permalink: /about/
-title: "Background"
+title: "About"
+description: "Tyler Hoecker is a fire scientist at Pyrologix and Vibrant Planet and a faculty affiliate at the University of Montana."
+redirect_from:
+  - /teaching/
 ---
 
-I study fire as a local catalyst of global climate change.
+Fire has shaped western forests for millennia, but across much of the West it now burns less often and more severely than it did historically. My work combines wildfire simulation, climate analogs, and field data to answer two questions. Which structures are most exposed to wildfire? Which forests are likely to look different after the next one?
 
-I am currently a Climate Adaptation Postdoctoral Scholar with the [Northwest Climate Adaptation Science Center (NW-CASC)](https://nwcasc.uw.edu/). The NW-CASC is partnership between northwestern universities and the USGS and is based at the University of Washington's [Earthlab](earthlab.uw.edu). I'm located in [Dr. Solomon Dobrowski's Forest Landscape Ecology Lab](https://www.cfc.umt.edu/research/forestlandscapeecologylab/) at the University of Montana in Missoula. [Download my CV as a PDF.](/assets/pdfs/Hoecker_Tyler_CV_2021.pdf)
+I'm a fire scientist at [Pyrologix](https://pyrologix.com) and [Vibrant Planet](https://www.vibrantplanet.net), and a faculty affiliate in the Department of Forest Management at the University of Montana. Before that I was a Climate Adaptation Postdoctoral Fellow with the Northwest Climate Adaptation Science Center, based in Solomon Dobrowski's Forest Landscape Ecology Lab in Missoula.
 
-##  Research interests 
+I earned my Ph.D. in Integrative Biology at the University of Wisconsin–Madison with Monica Turner. My dissertation asked how short-interval fires and a warmer climate change subalpine forests in Yellowstone and Glacier, and what that means for the wildlife that live in them. For my M.S. with Philip Higuera at the University of Montana, I used lake-sediment charcoal to reconstruct fire history in Alaska's boreal forest over the last several thousand years.
 
-I earned my Ph.D. from the University of Wisconsin-Madison, where I worked in the [Landscape and Ecosystem Ecology Lab](http://landscape.zoology.wisc.edu/) under the supervision of Dr. Monica Turner. My dissertation investigated interactions between short-interval fires and topographic position on postfire regeneration, consequences of forest change for wildlife in the Greater Yellowstone, and shifts in tree composition after recent fires in Glacier National Park. Read more about these projects on the [Research page](/research/).
+Science can tell us which forests are likely to change and which homes are most exposed. Deciding what to protect, and what to let go, is up to the people who live with the outcome.
 
-Natural and human systems across the globe are changing at unprecedented rates. My research seeks to understand how fire -a key driver of material and energy cycling, species composition, and ecosystem function across much of North America’s forests- will shape the future of forest ecosystems and impact their role in broader coupled social-ecological systems. My work is focused on forests in western North America (Alaska's boreal forest and the US Northern Rockies), covering stand to landscape spatial scales and paleoecological to contemporary time scales.
+Outside work I get around by foot, bike, ski, and on rock. I also chair Missoula's Open Space Advisory Committee.
 
-Landscape ecology focuses on how the spatial relationships of processes constrain their behavior, but is also explicitly concerned with the ways that human and non-human processes interact. My work seeks to use the mechanistic insights gained from ecological research to inform forest management. I ask basic ecological questions: How do forests respond to rare or novel disturbances? What are the biophysical constraints on tree regeneration? But these have significant implications for our relationship with ecosystems: What services do we gain or lose when forests become grasslands? How does reorganization of forests impact animal biodiversity? My work has a home in landscape ecology because it sits at the intersection of complex ecological and social questions.
+{% comment %} TODO: add CV link once the 2026 PDF (without address and phone) is in /assets/pdfs/ {% endcomment %}
 
-For my MS in [Dr. Philip Higuera's PaleoEcology and Fire Ecology Lab](https://www.cfc.umt.edu/research/paleoecologylab/) at the University of Montana, I reconstructed the last 450+ years of fire activity in an Alaskan interior boreal forest landscape to explore interactions among fire, climate and tree establishment. I also synthesized a body of paleofire records from across the Alaskan boreal forest to characterize biome-scale patterns and drivers of fire activity during the Holocene. 
+## Positions
 
-##  Personal interests 
+- **Fire Scientist**, Pyrologix and Vibrant Planet, 2023–present
+- **Faculty Affiliate**, Department of Forest Management, University of Montana, 2024–present
+- **Climate Adaptation Postdoctoral Fellow**, Northwest Climate Adaptation Science Center, University of Washington and University of Montana, 2021–2023
 
-My passion for exploring the natural world is what led me to science, and I enjoy a variety of methods for doing so: by foot, bike, ski, and on rock. I am powered by good food, fresh coffee and hoppy beer.
+## Education
 
-Before beginning graduate school, I spent six months living aboard a small sailboat in the south Pacific. You can [download "Ocean Wilderness", a collection of photographs and essays I produced on the experience](/assets/pdfs/OceanWilderness.pdf)
+- **Ph.D., Integrative Biology**, minor in Quantitative Ecology, University of Wisconsin–Madison, 2021
+- **M.S., Systems Ecology**, University of Montana, 2017
+- **B.A., Environmental Science**, Willamette University, 2011
+
+## Teaching
+
+- **Instructor of record:** Landscape Ecology (BIOE 451), University of Montana Flathead Lake Biological Station, 2023; Forest Ecology (FORS 330), University of Montana, 2022
+- **Guest lectures:** species distribution modeling, the tidyverse, short-interval fire, fire history, and postfire regeneration at the University of Montana; fire ecology at the Wild Rockies Field Institute; disturbance and paleoecology at UW–Madison
+- **Teaching assistant:** introductory biology and ecology at UW–Madison; fire ecology and management at the University of Idaho
 
 ## Contact
 
-Franke College of Forestry and Conservation
-
-University of Montana 
-
-32 Campus Drive
-
-Missoula, MT 59812
-
-Email: hoecker [at] wisc [dot] edu  
-
-Twitter: @tylerhoecker  
-
-
+Use the [contact form](/contact/), or find me on [LinkedIn](https://www.linkedin.com/in/tyler-hoecker/) · [GitHub](https://github.com/tylerhoecker) · [ORCID](https://orcid.org/0000-0001-8680-8809)

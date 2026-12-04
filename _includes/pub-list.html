@@ -1,0 +1,4 @@
+{%- comment -%} Renders publications whose id is in include.ids (array), newest first. {%- endcomment -%}
+{%- for p in site.data.publications -%}
+  {%- if include.ids contains p.id -%}{% include pub.html pub=p %}{%- endif -%}
+{%- endfor -%}

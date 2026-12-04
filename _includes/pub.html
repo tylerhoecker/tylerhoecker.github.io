@@ -1,0 +1,16 @@
+{%- comment -%} Renders one publication. Pass pub=<entry from site.data.publications>. {%- endcomment -%}
+{%- assign p = include.pub -%}
+<p class="pub">
+  {%- for a in p.authors -%}
+    {%- assign last = a | split: "," | first -%}
+    {%- if last == site.data.pubs_self -%}<strong>{{ a }}</strong>{%- else -%}{{ a }}{%- endif -%}
+    {%- unless forloop.last -%}, {% endunless -%}
+  {%- endfor %}
+  ({{ p.year }}). {{ p.title }}. <em>{{ p.venue }}</em>
+  {%- if p.volume %} {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}{% endif -%}
+  {%- if p.pages %}: {{ p.pages }}{% endif -%}.
+  {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% endif %}
+  {%- if p.oa_url %} · <a href="{{ p.oa_url }}">Free to read</a>{% endif %}
+  {%- if p.pdf %} · <a href="{{ p.pdf }}">PDF</a>{% endif %}
+  {%- if p.url %} · <a href="{{ p.url }}">Link</a>{% endif %}
+</p>
