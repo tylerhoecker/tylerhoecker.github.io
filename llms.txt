@@ -17,7 +17,7 @@ Profiles: [ORCID 0000-0001-8680-8809](https://orcid.org/0000-0001-8680-8809), [G
 
 - Hoecker, T. J., et al. (2026). Alternative future vegetation pathways reveal potential transformations of western US ecosystems. Global Change Biology. https://doi.org/10.1111/gcb.70795
 - Hoecker, T. J., et al. (2026). Predictive performance of wildfire structure exposure modeling in the western US. EarthArXiv preprint. https://doi.org/10.31223/x5b78z
-- Safford, H. D., et al. (2025). A collaborative, cloud-based decision support system for structured wildfire risk mitigation planning. Ecological Modelling. https://doi.org/10.1016/j.ecolmodel.2025.111464
+- Safford, H. D., et al. (2026). A collaborative, cloud-based decision support system for structured wildfire risk mitigation planning. Ecological Modelling. https://doi.org/10.1016/j.ecolmodel.2025.111464
 - Russell, A., et al. (2024). A fire-use decision model to improve the United States' wildfire management and support climate change adaptation. Cell Reports Sustainability. https://doi.org/10.1016/j.crsus.2024.100125
 - Hoecker, T. J., Parks, S. A., Krosby, M., Dobrowski, S. Z. (2023). Widespread exposure to altered fire regimes under 2 °C warming is projected to transform conifer forests of the Western United States. Communications Earth & Environment. https://doi.org/10.1038/s43247-023-00954-8
 - Hoecker, T. J., Turner, M. G. (2022). A short-interval reburn catalyzes departures from historical structure and composition in a mesic mixed-conifer forest. Forest Ecology and Management. https://doi.org/10.1016/j.foreco.2021.119814

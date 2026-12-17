@@ -1,5 +1,30 @@
 [
   {
+    "id": "W7117542802",
+    "title": "A collaborative, cloud-based decision support system for structured wildfire risk mitigation planning",
+    "authors": [
+      "Safford, H. D.",
+      "Miller, C.",
+      "Perrot, D.",
+      "Gilbert, S. L.",
+      "Hoecker, T. J.",
+      "Koontz, M.",
+      "Kornhauser, K.",
+      "Thompson, M.",
+      "Shannon, J. P.",
+      "et al. (13 authors)"
+    ],
+    "year": 2026,
+    "venue": "Ecological Modelling",
+    "volume": "514",
+    "issue": null,
+    "pages": "111464",
+    "doi": "10.1016/j.ecolmodel.2025.111464",
+    "oa_url": "https://doi.org/10.1016/j.ecolmodel.2025.111464",
+    "category": "article",
+    "first_author": false
+  },
+  {
     "id": "W7134276471",
     "title": "Alternative future vegetation pathways reveal potential transformations of western US ecosystems",
     "authors": [
@@ -65,31 +90,6 @@
     "oa_url": "https://eartharxiv.org/repository/object/13383/download/23585/",
     "category": "preprint",
     "first_author": true
-  },
-  {
-    "id": "W7117542802",
-    "title": "A collaborative, cloud-based decision support system for structured wildfire risk mitigation planning",
-    "authors": [
-      "Safford, H. D.",
-      "Miller, C.",
-      "Perrot, D.",
-      "Gilbert, S. L.",
-      "Hoecker, T. J.",
-      "Koontz, M.",
-      "Kornhauser, K.",
-      "Thompson, M.",
-      "Shannon, J. P.",
-      "et al. (13 authors)"
-    ],
-    "year": 2025,
-    "venue": "Ecological Modelling",
-    "volume": "514",
-    "issue": null,
-    "pages": "111464",
-    "doi": "10.1016/j.ecolmodel.2025.111464",
-    "oa_url": "https://doi.org/10.1016/j.ecolmodel.2025.111464",
-    "category": "article",
-    "first_author": false
   },
   {
     "id": "W4417221272",
@@ -346,17 +346,6 @@
     "first_author": true
   },
   {
-    "title": "Anticipating subalpine landscapes of the future: Responses to climate and fire-regime change in the northern US Rocky Mountains",
-    "authors": [
-      "Hoecker, T. J."
-    ],
-    "year": 2021,
-    "venue": "Ph.D. dissertation, University of Wisconsin–Madison",
-    "category": "thesis",
-    "id": "x-phd",
-    "first_author": true
-  },
-  {
     "id": "W3203837163",
     "title": "The magnitude, direction, and tempo of forest change in Greater Yellowstone in a warmer world with more fire",
     "authors": [
@@ -369,7 +358,7 @@
       "Westerling, A. L.",
       "Seidl, R."
     ],
-    "year": 2021,
+    "year": 2022,
     "venue": "Ecological Monographs",
     "volume": "92",
     "issue": "1",
@@ -378,6 +367,17 @@
     "oa_url": null,
     "category": "article",
     "first_author": false
+  },
+  {
+    "title": "Anticipating subalpine landscapes of the future: Responses to climate and fire-regime change in the northern US Rocky Mountains",
+    "authors": [
+      "Hoecker, T. J."
+    ],
+    "year": 2021,
+    "venue": "Ph.D. dissertation, University of Wisconsin–Madison",
+    "category": "thesis",
+    "id": "x-phd",
+    "first_author": true
   },
   {
     "id": "W3083852325",
