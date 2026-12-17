@@ -30,6 +30,9 @@ author:
   bio              : "Fire Scientist, Pyrologix & Vibrant Planet"
   location         : "Missoula, MT"
   links:
+    - label: "CV (PDF)"
+      icon: "fas fa-fw fa-file-pdf"
+      url: "/assets/pdfs/Hoecker_Tyler_CV.pdf"
     - label: "ORCID"
       icon: "fab fa-fw fa-orcid"
       url: "https://orcid.org/0000-0001-8680-8809"
