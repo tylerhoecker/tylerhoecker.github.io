@@ -29,4 +29,5 @@ Profiles: [ORCID 0000-0001-8680-8809](https://orcid.org/0000-0001-8680-8809), [G
 ## Other pages
 
 - [About](https://tylerhoecker.github.io/about/): positions, education, teaching.
+- [CV (PDF)](https://tylerhoecker.github.io/assets/pdfs/Hoecker_Tyler_CV.pdf): full curriculum vitae, updated December 2026.
 - [Talks & media](https://tylerhoecker.github.io/talks/): conference talks with recordings, organized workshops and symposia, podcast and press coverage.
