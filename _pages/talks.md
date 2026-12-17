@@ -8,19 +8,19 @@ description: "Selected talks with recordings, organized symposia, and media cove
 
 ## Selected talks
 
-- **Severity in shrublands: Measuring beneficial fire at scale in non-forest ecosystems.** Workshop with M. Koontz, K. Duffy, A. Latimer, M. North, and others. AFE Beneficial Fire Summit, San Diego, CA, December 2026.
-- **Opportunities for intentional fire use and opportunity costs of no action.** With K. O'Connor, C. Moran, M. Jaffe, M. Callahan, J. Campanella, and M. Thompson. North American Forest Ecology Workshop, Missoula, MT, 2026.
-- **Supporting strategic prefire planning with context-specific risk assessments.** With G. Ayres, J. Peeler, J. Stephens, K. Duffy, S. Gilbert, and K. O'Connor. 11th International Fire Ecology and Management Congress, New Orleans, LA, 2025.
+- **Severity in shrublands: Measuring beneficial fire at scale in non-forest ecosystems.** Workshop with M. Koontz, K. Duffy, A. Latimer, M. North, and others. [AFE](https://fireecology.org/) Beneficial Fire Summit, San Diego, CA, December 2026.
+- **Opportunities for intentional fire use and opportunity costs of no action.** With K. O'Connor, C. Moran, M. Jaffe, M. Callahan, J. Campanella, and M. Thompson. [North American Forest Ecology Workshop](https://nafew2026.org/), Missoula, MT, 2026.
+- **Supporting strategic prefire planning with context-specific risk assessments.** With G. Ayres, J. Peeler, J. Stephens, K. Duffy, S. Gilbert, and K. O'Connor. 11th [International Fire Ecology and Management Congress](https://fireecology.org/), New Orleans, LA, 2025.
 - **Opportunities for intentional fire use and opportunity costs of no action.** With K. O'Connor, C. Moran, M. Jaffe, M. Callahan, J. Campanella, and M. Thompson. 11th International Fire Ecology and Management Congress, New Orleans, LA, 2025.
-- **Anticipating fire-driven transformation of conifer forests and pathways for stewardship.** 10th International Fire Ecology and Management Congress, Monterey, CA, 2023. Invited. [Slides](https://go.vibrantplanet.net/hubfs/AFE_2023_FireRegimeExposure.pptx.pdf)
-- **Widespread exposure to fire-regime change will transform conifer forests but ecosystem feedbacks may support persistence.** Ecological Society of America Annual Meeting, Portland, OR, 2023. Invited. [Recording](https://youtu.be/RXGUG14Q4e0?t=525)
-- **Short-interval high-severity reburns change the playing field for forest recovery.** With K. Braziunas. Northern Rockies Fire Science Network webinar, 2023. [Webinar](https://nrfirescience.org/resource/25473)
+- **Anticipating fire-driven transformation of conifer forests and pathways for stewardship.** 10th [International Fire Ecology and Management Congress](https://fireecology.org/), Monterey, CA, 2023. Invited. [Slides](https://go.vibrantplanet.net/hubfs/AFE_2023_FireRegimeExposure.pptx.pdf)
+- **Widespread exposure to fire-regime change will transform conifer forests but ecosystem feedbacks may support persistence.** [Ecological Society of America](https://www.esa.org/) Annual Meeting, Portland, OR, 2023. Invited. [Recording](https://youtu.be/RXGUG14Q4e0?t=525)
+- **Short-interval high-severity reburns change the playing field for forest recovery.** With K. Braziunas. [Northern Rockies Fire Science Network](https://www.nrfirescience.org/) webinar, 2023. [Webinar](https://nrfirescience.org/resource/25473)
 - **Anticipating forests of the future in the northern Rockies.** Montana Institute on Ecosystems, Climate Smart Montana, 2022. Invited. [Recording](https://www.montana.edu/communitydevelopment/csm/6-2-2022%20CMS%20Meeting.mp4)
-- **Mapping forest vulnerability to fire-driven transformation.** International Association for Landscape Ecology–North America, 2022. [Recording](https://youtu.be/kh_ZYaCgNmE?t=4452)
-- **Deep Dive follow-up: Mapping vulnerability to fire-driven transformation.** Northwest Climate Adaptation Science Center workshop for land managers, 2022. [Recording](https://vimeo.com/677813680/e30ae05382)
+- **Mapping forest vulnerability to fire-driven transformation.** [International Association for Landscape Ecology–North America](https://www.ialena.org/), 2022. [Recording](https://youtu.be/kh_ZYaCgNmE?t=4452)
+- **Deep Dive follow-up: Mapping vulnerability to fire-driven transformation.** [Northwest Climate Adaptation Science Center](https://nwcasc.uw.edu/) workshop for land managers, 2022. [Recording](https://vimeo.com/677813680/e30ae05382)
 - **Emerging responses to climate and fire-regime change in the northern US Rocky Mountains.** Kansas State University, Division of Biology seminar, 2021.
 - **Interactions between niche dimensions drive landscape suitability for three forest vertebrates during the 21st century.** University of Montana Wildlife Biology Program seminar, 2021.
-- **Past Fire: A virtual discussion of what came before and what lies ahead.** With B. Magi. North by North Festival, Anchorage Museum, 2020. [Recording](https://www.crowdcast.io/e/nxn2020_pastfire)
+- **Past Fire: A virtual discussion of what came before and what lies ahead.** With B. Magi. North by North Festival, [Anchorage Museum](https://www.anchoragemuseum.org/), 2020. [Recording](https://www.crowdcast.io/e/nxn2020_pastfire)
 - **Spatiotemporal trends in late-Holocene fire regimes in arctic and boreal Alaska.** AGU Fall Meeting, San Francisco, 2015. Best Student Presentation in Biogeosciences.
 
 ## Organized workshops and symposia

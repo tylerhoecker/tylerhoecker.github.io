@@ -14,11 +14,11 @@ Wildfire risk combines hazard, what fire is likely to do, with the exposure and 
 
 ## [Fire-driven ecological transformation](/research/transformation/)
 
-Warming will change western forests, but where and when fire turns that pressure into abrupt change remains uncertain. I use climate analogs and simulation models to map where transformation is likely and where the trajectory is still open.
+Warming will change western forests, but where and when fire turns that pressure into abrupt change remains uncertain. I use [climate analogs](https://www.vpdatacommons.org/data-story/climate-analogs) and simulation models to map where transformation is likely and where the trajectory is still open.
 
 ## [Postfire regeneration and short-interval fire](/research/regeneration/)
 
-Subalpine forests evolved with fires 100 to 300 years apart, but reburns within a few decades are becoming common. Field work in Yellowstone and Glacier shows that aspect and seed supply decide whether trees come back.
+Subalpine forests evolved with fires 100 to 300 years apart, but reburns within a few decades are becoming common. Field work in [Yellowstone](https://www.nps.gov/yell/) and [Glacier](https://www.nps.gov/glac/) shows that aspect and seed supply decide whether trees come back.
 
 ## [Paleofire in boreal Alaska](/research/paleofire/)
 

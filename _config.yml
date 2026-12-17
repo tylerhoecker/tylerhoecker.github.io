@@ -22,15 +22,7 @@ contact_form_endpoint    :
 google_site_verification :
 bing_site_verification   :
 
-# Structured data: tells search engines this site is about a person
-social:
-  type                   : Person
-  name                   : "Tyler J. Hoecker"
-  links:
-    - "https://orcid.org/0000-0001-8680-8809"
-    - "https://scholar.google.com/citations?user=wblFkoYAAAAJ"
-    - "https://www.linkedin.com/in/tyler-hoecker/"
-    - "https://github.com/tylerhoecker"
+# Structured data (Person, WebSite, publications) is in _includes/head/custom.html
 
 author:
   name             : "Tyler J. Hoecker"
@@ -73,6 +65,9 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - TEXT_WORKSHOP.md
+  - photo_options*.jpg
+  - scratch_figs
 
 # Conversion
 markdown: kramdown

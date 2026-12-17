@@ -1,3 +1,114 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+
+{%- comment -%} Structured data: one Person node shared by every page, plus page-specific nodes. {%- endcomment -%}
+{%- assign person_id = site.url | append: "/#person" -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ person_id }}",
+      "name": "Tyler J. Hoecker",
+      "alternateName": "Tyler Hoecker",
+      "givenName": "Tyler",
+      "familyName": "Hoecker",
+      "honorificSuffix": "PhD",
+      "jobTitle": "Fire Scientist",
+      "description": {{ site.description | jsonify }},
+      "url": "{{ site.url }}/",
+      "image": "{{ site.url }}{{ site.author.avatar }}",
+      "worksFor": [
+        {"@type": "Organization", "name": "Pyrologix", "url": "https://pyrologix.com"},
+        {"@type": "Organization", "name": "Vibrant Planet", "url": "https://vibrantplanet.com"}
+      ],
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Montana, W.A. Franke College of Forestry and Conservation", "url": "https://www.umt.edu/forestry/"},
+      "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "University of Wisconsin–Madison"},
+        {"@type": "CollegeOrUniversity", "name": "University of Montana"},
+        {"@type": "CollegeOrUniversity", "name": "Willamette University"}
+      ],
+      "homeLocation": {"@type": "Place", "name": "Missoula, Montana, USA"},
+      "knowsAbout": ["Wildfire risk assessment", "Fire ecology", "Fire behavior modeling", "Prescribed fire planning", "Structure exposure to wildfire", "Ember transmission", "Forest ecology", "Postfire tree regeneration", "Forest demography", "Climate analogs", "Ecological transformation", "Paleofire", "Landscape ecology"],
+      "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0001-8680-8809"},
+      "sameAs": [
+        "https://orcid.org/0000-0001-8680-8809",
+        "https://scholar.google.com/citations?user=wblFkoYAAAAJ",
+        "https://www.linkedin.com/in/tyler-hoecker/",
+        "https://github.com/tylerhoecker"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ site.url }}/#website",
+      "url": "{{ site.url }}/",
+      "name": {{ site.title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "publisher": {"@id": "{{ person_id }}"},
+      "about": {"@id": "{{ person_id }}"},
+      "inLanguage": "en-US"
+    }
+    {%- if page.url == "/about/" -%},
+    {
+      "@type": "ProfilePage",
+      "@id": "{{ site.url }}/about/#profile",
+      "url": "{{ site.url }}/about/",
+      "name": {{ page.title | jsonify }},
+      "isPartOf": {"@id": "{{ site.url }}/#website"},
+      "mainEntity": {"@id": "{{ person_id }}"}
+    }
+    {%- endif -%}
+    {%- if page.url == "/publications/" -%},
+    {
+      "@type": "CollectionPage",
+      "@id": "{{ site.url }}/publications/#page",
+      "url": "{{ site.url }}/publications/",
+      "name": "Publications by Tyler J. Hoecker",
+      "isPartOf": {"@id": "{{ site.url }}/#website"},
+      "about": {"@id": "{{ person_id }}"},
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {%- for p in site.data.publications -%}
+          {
+            "@type": "ListItem",
+            "position": {{ forloop.index }},
+            "item": {
+              "@type": {% case p.category %}{% when "dataset" %}"Dataset"{% when "thesis" %}"Thesis"{% when "report" %}"Report"{% else %}"ScholarlyArticle"{% endcase %},
+              "name": {{ p.title | jsonify }},
+              "headline": {{ p.title | truncate: 110 | jsonify }},
+              "datePublished": "{{ p.year }}",
+              {%- if p.venue %}"isPartOf": {"@type": "Periodical", "name": {{ p.venue | jsonify }}},{% endif %}
+              {%- if p.doi %}"url": "https://doi.org/{{ p.doi }}", "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ p.doi | jsonify }}},{% elsif p.url %}"url": {{ p.url | jsonify }},{% elsif p.oa_url %}"url": {{ p.oa_url | jsonify }},{% endif %}
+              "author": [
+                {%- assign sep = "" -%}
+                {%- for a in p.authors -%}{%- unless a contains "et al." -%}
+                {%- assign last = a | split: "," | first -%}
+                {{ sep }}{%- if last == site.data.pubs_self -%}{"@id": "{{ person_id }}"}{%- else -%}{"@type": "Person", "name": {{ a | jsonify }}}{%- endif -%}
+                {%- assign sep = "," -%}
+                {%- endunless -%}{%- endfor -%}
+              ]
+            }
+          }{%- unless forloop.last -%},{%- endunless -%}
+          {%- endfor -%}
+        ]
+      }
+    }
+    {%- endif -%}
+    {%- if page.url contains "/research/" and page.url != "/research/" -%},
+    {
+      "@type": "WebPage",
+      "@id": "{{ site.url }}{{ page.url }}#page",
+      "url": "{{ site.url }}{{ page.url }}",
+      "name": {{ page.title | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "isPartOf": {"@id": "{{ site.url }}/#website"},
+      "author": {"@id": "{{ person_id }}"},
+      "about": {"@id": "{{ person_id }}"}
+    }
+    {%- endif %}
+  ]
+}
+</script>

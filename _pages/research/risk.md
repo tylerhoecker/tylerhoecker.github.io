@@ -16,7 +16,7 @@ We scored the Structure Exposure Score (SES), mapped for 2017 landscape conditio
 
 ## Fire behavior for the season you're planning in
 
-Most risk assessments simulate fire under the high-spread weather that drives the most damaging wildfires. That is the right lens for multi-year planning, but it says little about the fire a manager would see in May, or on an ordinary August afternoon. We classified hourly weather from 2011 to 2023 into the 216 wind and fuel-moisture scenarios that WildEST simulates, at 120-m resolution, and weighted each scenario's simulated intensity by how often it actually occurs in each month.
+Most risk assessments simulate fire under the high-spread weather that drives the most damaging wildfires. That is the right lens for multi-year planning, but it says little about the fire a manager would see in May, or on an ordinary August afternoon. We classified hourly weather from 2011 to 2023 into the 216 wind and fuel-moisture scenarios that WildEST, Pyrologix's fire-behavior modeling utility, simulates, at 120-m resolution, and weighted each scenario's simulated intensity by how often it actually occurs in each month.
 
 {% include figure image_path="/assets/images/research/seasonal_scenario_weighting.jpg" alt="Diagram: scenario frequency weights times scenario fire intensity, summed into a scenario-weighted hazard layer" caption="Scenario-weighted hazard: the observed frequency of each weather scenario, multiplied by the fire intensity simulated under it and summed cell by cell." %}
 
@@ -26,7 +26,7 @@ The choice of conditions can flip the answer. For a birding viewshed, simulated 
 
 ## When can managers burn?
 
-Prescribed fire is limited by terrain and access, fire behavior, weather, fire danger, and crews, and each constraint binds at different times and places. Across the 3.2-million-acre Central Washington Initiative landscape, we modeled every hour from 2011 to 2023 and calibrated access and safety thresholds against about 4,900 observed prescribed burns.
+Prescribed fire is limited by terrain and access, fire behavior, weather, fire danger, and crews, and each constraint binds at different times and places. Across the 3.2-million-acre Central Washington Initiative landscape, a Wildfire Crisis Strategy priority landscape on and around the [Okanogan-Wenatchee National Forest](https://www.fs.usda.gov/r06/okanogan-wenatchee), we modeled every hour from 2011 to 2023 and calibrated access and safety thresholds against about 4,900 observed prescribed burns.
 
 Two-thirds of burnable ground (68%, 2.1 million acres) is near a road, away from structures, and gentle enough to burn. That footprint contains 87% of the area burned in the observed prescribed fires. On that ground, an average location has a burn window on 211 days a year, defined as at least 3 consecutive afternoon hours with simulated flame length of 12 ft or less. Requiring a second window the next day for mop-up leaves 182 days. Requiring fire danger that is low or falling leaves 126. The fire-danger requirement removes the most days, 31% of those remaining, and shifts the best burning from July and August to April, May, and October, the months when most prescribed burning happens.
 
@@ -44,11 +44,11 @@ Thinning adds opportunity where flame length is the binding limit. Where fuels c
 
 ## Decision support
 
-At Vibrant Planet I develop the fire modeling and risk analyses behind our [wildfire planning platform](https://vibrantplanet.com/platform), which lets planners compare treatment scenarios by how much they reduce hazard and exposure to the things people care about. The platform's design is described in Safford et al. (2025). In 2026, [CAL FIRE began deploying it](https://vibrantplanet.com/insights/cal-fire-and-vibrant-planet-a-statewide-partnership-to-transform-wildfire-planning) across all 21 of its Units and six Contract Counties to build and track Unit Fire Plans ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7457116097776078849/)). For the Amador-El Dorado Unit, the platform evaluated 2 million acres and identified about 117,000 acres, roughly 6% of the area, where treatment would capture more than half of the modeled risk reduction ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7509277127381405699/)).
+At Vibrant Planet I develop the fire modeling and risk analyses behind our [wildfire planning platform](https://vibrantplanet.com/platform), which lets planners compare treatment scenarios by how much they reduce hazard and exposure to the things people care about. The platform's design is described in [Safford et al. (2025)](https://doi.org/10.1016/j.ecolmodel.2025.111464) in *Ecological Modelling*. In 2026, [CAL FIRE began deploying it](https://vibrantplanet.com/insights/cal-fire-and-vibrant-planet-a-statewide-partnership-to-transform-wildfire-planning) across all 21 of its Units and six Contract Counties to build and track Unit Fire Plans ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7457116097776078849/)). For the Amador-El Dorado Unit, the platform evaluated 2 million acres and identified about 117,000 acres, roughly 6% of the area, where treatment would capture more than half of the modeled risk reduction ([LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7509277127381405699/)).
 
 {% include figure image_path="/assets/images/research/vp_platform.jpg" alt="Map of treatment projects with a panel comparing pre- and post-treatment outcomes" caption="Comparing treatment scenarios in the Vibrant Planet platform. Image: Vibrant Planet." %}
 
-I also contribute to a decision model for when and where to use fire as a management tool (Russell et al. 2024).
+I also contribute to a decision model for when and where to use fire as a management tool ([Russell et al. 2024](https://doi.org/10.1016/j.crsus.2024.100125), *Cell Reports Sustainability*).
 
 ## Publications
 

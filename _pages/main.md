@@ -14,7 +14,7 @@ feature_row:
   - image_path: /assets/images/research/cwi_burn_days_maps.jpg
     alt: "Maps of prescribed-fire burn days in the Central Washington Initiative landscape"
     title: "Fire modeling for planning"
-    excerpt: "I develop and implement the analyses behind wildfire risk assessments for agencies, counties, and utilities: burn probability, fire behavior, and ember transmission, tested against observed fires. The same analyses of historical weather and fire-behavior modeling can be used to identify prescribed-fire windows. In central Washington, an average location has a burn window on 211 days a year, but only 86 once mop-up, fire danger, and crew availability are accounted for. *Pyrologix & Vibrant Planet*"
+    excerpt: "I develop and implement the analyses behind wildfire risk assessments for agencies, counties, and utilities: burn probability, fire behavior, and ember transmission, tested against observed fires. The same analyses of historical weather and fire-behavior modeling can be used to identify prescribed-fire windows. In the [Central Washington Initiative](/research/risk/#when-can-managers-burn) landscape, an average location has a burn window on 211 days a year, but only 86 once mop-up, fire danger, and crew availability are accounted for. *Pyrologix & Vibrant Planet*"
     url: "/research/risk/"
     btn_class: "btn--primary"
     btn_label: "Wildfire risk and fire planning"
@@ -42,7 +42,7 @@ feature_row2:
     btn_label: "Talks & media"
 ---
 
-I'm a fire scientist at [Pyrologix](https://pyrologix.com) and [Vibrant Planet](https://www.vibrantplanet.net) in Missoula, Montana. I build wildfire and climate risk models using process-based simulation, field data, and statistical models. I test them against observations. Federal agencies and land managers use that work to plan fuel treatments and community protection. I trained as a landscape ecologist and have spent more than a decade on field and modeling research in the Northern Rockies, the Pacific Northwest, and Alaska.
+I'm a fire scientist at [Pyrologix](https://pyrologix.com) and [Vibrant Planet](https://vibrantplanet.com) in Missoula, Montana. I build wildfire and climate risk models using process-based simulation, field data, and statistical models. I test them against observations. Federal agencies and land managers use that work to plan fuel treatments and community protection. More on each line of work is on the [research](/research/) page, and every paper is on the [publications](/publications/) page. I trained as a landscape ecologist and have spent more than a decade on field and modeling research in the Northern Rockies, the Pacific Northwest, and Alaska, including [Yellowstone](https://www.nps.gov/yell/) and [Glacier](https://www.nps.gov/glac/) National Parks.
 
 {% include feature_row %}
 

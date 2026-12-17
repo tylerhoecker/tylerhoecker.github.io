@@ -1,0 +1,32 @@
+# Tyler J. Hoecker
+
+> Tyler Hoecker, PhD, is a fire scientist at Pyrologix and Vibrant Planet in Missoula, Montana, and a faculty affiliate in the Department of Forest Management at the University of Montana. He builds wildfire and climate risk models from process-based fire simulation, field data, and statistical models, and tests them against observed fires. Federal agencies, states, counties, and utilities use the work to plan fuel treatments, prescribed fire, and community protection.
+
+His work spans fire ecology, forest ecology, wildfire risk to communities, and fire management, with a long thread on tree regeneration and demography after fire. Most projects pair simulation models of fire or forest dynamics with statistical models and a clear conceptual frame, such as Resist–Accept–Direct, so the results can be applied and communicated. He trained as a landscape ecologist (Ph.D., University of Wisconsin–Madison, with Monica Turner; M.S., University of Montana, with Philip Higuera) and was a Climate Adaptation Postdoctoral Fellow with the Northwest Climate Adaptation Science Center.
+
+Profiles: [ORCID 0000-0001-8680-8809](https://orcid.org/0000-0001-8680-8809), [Google Scholar](https://scholar.google.com/citations?user=wblFkoYAAAAJ), [LinkedIn](https://www.linkedin.com/in/tyler-hoecker/), [GitHub](https://github.com/tylerhoecker). Contact through the [contact page](https://tylerhoecker.github.io/contact/).
+
+## Research
+
+- [Wildfire risk and fire planning](https://tylerhoecker.github.io/research/risk/): Structure exposure modeling validated against 2017–2022 western US fires (per-fire AUC 0.83, overall 0.76; ember load alone 0.76). Seasonal, scenario-weighted fire hazard from 216 wind and fuel-moisture scenarios. Prescribed-fire opportunity in the 3.2-million-acre Central Washington Initiative landscape: 211 burn-window days a year at an average location, 126 after mop-up and fire-danger requirements, 86 once crew availability is counted. Decision support at Vibrant Planet, including the CAL FIRE statewide partnership.
+- [Fire-driven ecological transformation](https://tylerhoecker.github.io/research/transformation/): Climate-analog projections show high or very high vulnerability to ecological transformation across 29% of the western US (nearly 1 million km²); subalpine forest could contract by 54% (Global Change Biology, 2026). Under 2 °C of warming, 65% of western conifer forests are exposed to fire-regime change, and mean burn severity is projected to decline across 63% of them (Communications Earth & Environment, 2023). Fire-driven vegetation change constrains habitat for forest vertebrates in Greater Yellowstone.
+- [Postfire regeneration and short-interval fire](https://tylerhoecker.github.io/research/regeneration/): Field experiments in Yellowstone and surveys in Glacier National Park show that aspect and seed supply decide whether conifers regenerate after short-interval reburns. Fewer than 1% of planted seeds established on south-facing slopes; seedling density was 45 times higher after a long-interval fire than after a 15-year reburn.
+- [Paleofire in boreal Alaska](https://tylerhoecker.github.io/research/paleofire/): Lake-sediment charcoal records show fire tracked black spruce expansion and warm periods; burning in the last century exceeds anything in the past 8,000 years across much of Alaska.
+
+## Selected publications
+
+- Hoecker, T. J., et al. (2026). Alternative future vegetation pathways reveal potential transformations of western US ecosystems. Global Change Biology. https://doi.org/10.1111/gcb.70795
+- Hoecker, T. J., et al. (2026). Predictive performance of wildfire structure exposure modeling in the western US. EarthArXiv preprint. https://doi.org/10.31223/x5b78z
+- Safford, H. D., et al. (2025). A collaborative, cloud-based decision support system for structured wildfire risk mitigation planning. Ecological Modelling. https://doi.org/10.1016/j.ecolmodel.2025.111464
+- Russell, A., et al. (2024). A fire-use decision model to improve the United States' wildfire management and support climate change adaptation. Cell Reports Sustainability. https://doi.org/10.1016/j.crsus.2024.100125
+- Hoecker, T. J., Parks, S. A., Krosby, M., Dobrowski, S. Z. (2023). Widespread exposure to altered fire regimes under 2 °C warming is projected to transform conifer forests of the Western United States. Communications Earth & Environment. https://doi.org/10.1038/s43247-023-00954-8
+- Hoecker, T. J., Turner, M. G. (2022). A short-interval reburn catalyzes departures from historical structure and composition in a mesic mixed-conifer forest. Forest Ecology and Management. https://doi.org/10.1016/j.foreco.2021.119814
+- Hoecker, T. J., Turner, M. G. (2022). Combined effects of climate and fire-driven vegetation change constrain the distributions of forest vertebrates during the 21st century. Diversity and Distributions. https://doi.org/10.1111/ddi.13470
+- Hoecker, T. J., Hansen, W. D., Turner, M. G. (2020). Topographic position amplifies consequences of short-interval stand-replacing fires on postfire tree establishment in subalpine conifer forests. Forest Ecology and Management. https://doi.org/10.1016/j.foreco.2020.118523
+- Hoecker, T. J., Higuera, P. E., Kelly, R., Hu, F. S. (2020). Arctic and boreal paleofire records reveal drivers of fire activity and departures from Holocene variability. Ecology. https://doi.org/10.1002/ecy.3096
+- Full list: https://tylerhoecker.github.io/publications/
+
+## Other pages
+
+- [About](https://tylerhoecker.github.io/about/): positions, education, teaching.
+- [Talks & media](https://tylerhoecker.github.io/talks/): conference talks with recordings, organized workshops and symposia, podcast and press coverage.
