@@ -3,9 +3,11 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
-  - title: "Talks & media"
+  - title: "Talks"
     url: /talks/
   - title: "About"
     url: /about/
+  - title: "CV"
+    url: /assets/pdfs/Hoecker_Tyler_CV.pdf
   - title: "Contact"
     url: /contact/

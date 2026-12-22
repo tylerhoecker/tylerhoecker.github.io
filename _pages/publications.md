@@ -2,8 +2,6 @@
 permalink: /publications/
 title: "Publications"
 description: "Peer-reviewed articles, preprints, datasets, and reports by Tyler Hoecker on wildfire risk, fire ecology, and forest change."
-toc: true
-toc_label: "Sections"
 ---
 
 Also on [Google Scholar](https://scholar.google.com/citations?user=wblFkoYAAAAJ) and [ORCID](https://orcid.org/0000-0001-8680-8809).

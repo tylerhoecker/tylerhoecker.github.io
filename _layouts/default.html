@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link href="{{ '/feed.xml' | relative_url }}" type="application/atom+xml" rel="alternate" title="{{ site.title }} feed">
+  {% include head/custom.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body{% if page.url == '/' %} class="home"{% endif %}>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-name" href="/">Tyler J. Hoecker</a>
+    <nav aria-label="Main">
+      {%- for item in site.data.navigation.main %}
+      <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% elsif item.url == '/research/' and page.url contains '/research/' %} aria-current="true"{% endif %}>{{ item.title }}</a>
+      {%- endfor %}
+    </nav>
+  </header>
+  <main id="main">
+{{ content }}
+  </main>
+  <footer class="site-footer">
+    <p>{{ site.author.location }}</p>
+    <p class="links">
+      {%- for l in site.author.links %}
+      <a href="{{ l.url }}"{% if l.url contains '://' %} rel="me"{% endif %}>{{ l.label }}</a>
+      {%- endfor %}
+    </p>
+  </footer>
+</body>
+</html>
